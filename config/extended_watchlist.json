@@ -516,10 +516,10 @@
     "raw": "BABA"
   },
   {
-    "ticker": "IAC",
-    "bbg": "IAC US Equity",
+    "ticker": "PPLI",
+    "bbg": "PPLI US Equity",
     "category": "Uncategorized",
-    "raw": "IAC"
+    "raw": "PPLI US"
   },
   {
     "ticker": "PYPL",
@@ -586,12 +586,6 @@
     "bbg": "AMN US Equity",
     "category": "Healthcare providers",
     "raw": "AMN US"
-  },
-  {
-    "ticker": "CCRN",
-    "bbg": "CCRN US Equity",
-    "category": "Healthcare providers",
-    "raw": "CCRN US"
   },
   {
     "ticker": "EVH",
@@ -676,12 +670,6 @@
     "bbg": "CABO US Equity",
     "category": "Cable / Telco",
     "raw": "CABO"
-  },
-  {
-    "ticker": "LBRDK",
-    "bbg": "LBRDK US Equity",
-    "category": "Cable / Telco",
-    "raw": "LBRDK US"
   },
   {
     "ticker": "VOD",
@@ -874,12 +862,6 @@
     "bbg": "FLUT US Equity",
     "category": "Internet",
     "raw": "FLUT US"
-  },
-  {
-    "ticker": "FLTR",
-    "bbg": "FLTR LN Equity",
-    "category": "Internet",
-    "raw": "FLTR LN"
   },
   {
     "ticker": "WMG",
@@ -1126,12 +1108,6 @@
     "bbg": "HXL US Equity",
     "category": "Aerospace / defense",
     "raw": "HXL US"
-  },
-  {
-    "ticker": "AL",
-    "bbg": "AL US Equity",
-    "category": "Aerospace / defense",
-    "raw": "AL US"
   },
   {
     "ticker": "2588",
@@ -1758,10 +1734,10 @@
     "raw": "ECPG US"
   },
   {
-    "ticker": "EQR",
-    "bbg": "EQR US Equity",
+    "ticker": "VMRK",
+    "bbg": "VMRK US Equity",
     "category": "Financials and related",
-    "raw": "EQR US"
+    "raw": "VMRK US"
   },
   {
     "ticker": "MCD",
@@ -2046,12 +2022,6 @@
     "raw": "MTB"
   },
   {
-    "ticker": "BK",
-    "bbg": "BK US Equity",
-    "category": "Banks",
-    "raw": "BK"
-  },
-  {
     "ticker": "STT",
     "bbg": "STT US Equity",
     "category": "Banks",
@@ -2172,22 +2142,10 @@
     "raw": "RBLX US"
   },
   {
-    "ticker": "EA",
-    "bbg": "EA US Equity",
-    "category": "Media content",
-    "raw": "EA"
-  },
-  {
     "ticker": "SBGI",
     "bbg": "SBGI US Equity",
     "category": "Media content",
     "raw": "SBGI US"
-  },
-  {
-    "ticker": "TGNA",
-    "bbg": "TGNA US Equity",
-    "category": "Media content",
-    "raw": "TGNA"
   },
   {
     "ticker": "NYT",
@@ -3048,12 +3006,6 @@
     "raw": "GPK"
   },
   {
-    "ticker": "SEE",
-    "bbg": "SEE US Equity",
-    "category": "Packaging",
-    "raw": "SEE US"
-  },
-  {
     "ticker": "IP",
     "bbg": "IP US Equity",
     "category": "Packaging",
@@ -3070,12 +3022,6 @@
     "bbg": "JELD US Equity",
     "category": "Housing",
     "raw": "JELD"
-  },
-  {
-    "ticker": "AMWD",
-    "bbg": "AMWD US Equity",
-    "category": "Housing",
-    "raw": "AMWD"
   },
   {
     "ticker": "MAS",
@@ -3312,22 +3258,10 @@
     "raw": "PODD US"
   },
   {
-    "ticker": "MASI",
-    "bbg": "MASI US Equity",
-    "category": "Pharma / Med Devices",
-    "raw": "MASI US"
-  },
-  {
     "ticker": "UTHR",
     "bbg": "UTHR US Equity",
     "category": "Pharma / Med Devices",
     "raw": "UTHR"
-  },
-  {
-    "ticker": "HOLX",
-    "bbg": "HOLX US Equity",
-    "category": "Pharma / Med Devices",
-    "raw": "HOLX US"
   },
   {
     "ticker": "MDT",
@@ -3600,22 +3534,10 @@
     "raw": "WHR"
   },
   {
-    "ticker": "SNBR",
-    "bbg": "SNBR US Equity",
-    "category": "Bedding / furniture / household goods",
-    "raw": "SNBR US"
-  },
-  {
     "ticker": "HVT",
     "bbg": "HVT US Equity",
     "category": "Bedding / furniture / household goods",
     "raw": "HVT"
-  },
-  {
-    "ticker": "LEG",
-    "bbg": "LEG US Equity",
-    "category": "Bedding / furniture / household goods",
-    "raw": "LEG"
   },
   {
     "ticker": "CULP",
@@ -4080,12 +4002,6 @@
     "raw": "GTLB US"
   },
   {
-    "ticker": "CFLT",
-    "bbg": "CFLT US Equity",
-    "category": "Software",
-    "raw": "CFLT US"
-  },
-  {
     "ticker": "IONQ",
     "bbg": "IONQ US Equity",
     "category": "Technology",
@@ -4204,12 +4120,6 @@
     "bbg": "FHI US Equity",
     "category": "Financials and related",
     "raw": "FHI"
-  },
-  {
-    "ticker": "JHG",
-    "bbg": "JHG US Equity",
-    "category": "Financials and related",
-    "raw": "JHG"
   },
   {
     "ticker": "IVZ",
@@ -4884,12 +4794,6 @@
     "raw": "PHM UN"
   },
   {
-    "ticker": "AVB",
-    "bbg": "AVB US Equity",
-    "category": "Real Estate",
-    "raw": "AVB UN"
-  },
-  {
     "ticker": "RF",
     "bbg": "RF US Equity",
     "category": "Banks",
@@ -5286,10 +5190,10 @@
     "raw": "HII UN"
   },
   {
-    "ticker": "PSKY",
-    "bbg": "PSKY US Equity",
+    "ticker": "SKYD",
+    "bbg": "SKYD US Equity",
     "category": "Media content",
-    "raw": "PSKY UW"
+    "raw": "SKYD US"
   },
   {
     "ticker": "FRT",
@@ -5356,5 +5260,437 @@
     "bbg": "CAG US Equity",
     "category": "Cons. staples",
     "raw": "CAG UN"
+  },
+  {
+    "ticker": "HONA",
+    "bbg": "HONA US Equity",
+    "category": "Aerospace / defense",
+    "raw": "HONA US"
+  },
+  {
+    "ticker": "ENTG",
+    "bbg": "ENTG US Equity",
+    "category": "Technology",
+    "raw": "ENTG US"
+  },
+  {
+    "ticker": "TW",
+    "bbg": "TW US Equity",
+    "category": "Financials and related",
+    "raw": "TW US"
+  },
+  {
+    "ticker": "AZN",
+    "bbg": "AZN US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "AZN US"
+  },
+  {
+    "ticker": "ASX",
+    "bbg": "ASX US Equity",
+    "category": "Technology",
+    "raw": "ASX US"
+  },
+  {
+    "ticker": "SPCX",
+    "bbg": "SPCX US Equity",
+    "category": "Aerospace / defense",
+    "raw": "SPCX US"
+  },
+  {
+    "ticker": "MDLN",
+    "bbg": "MDLN US Equity",
+    "category": "Drug distributors / PBMs",
+    "raw": "MDLN US"
+  },
+  {
+    "ticker": "SUNB",
+    "bbg": "SUNB US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "SUNB US"
+  },
+  {
+    "ticker": "CHYM",
+    "bbg": "CHYM US Equity",
+    "category": "Payments",
+    "raw": "CHYM US"
+  },
+  {
+    "ticker": "CRCL",
+    "bbg": "CRCL US Equity",
+    "category": "Payments",
+    "raw": "CRCL US"
+  },
+  {
+    "ticker": "FIG",
+    "bbg": "FIG US Equity",
+    "category": "Software",
+    "raw": "FIG US"
+  },
+  {
+    "ticker": "CRDO",
+    "bbg": "CRDO US Equity",
+    "category": "Technology",
+    "raw": "CRDO US"
+  },
+  {
+    "ticker": "MTSI",
+    "bbg": "MTSI US Equity",
+    "category": "Technology",
+    "raw": "MTSI US"
+  },
+  {
+    "ticker": "LSCC",
+    "bbg": "LSCC US Equity",
+    "category": "Technology",
+    "raw": "LSCC US"
+  },
+  {
+    "ticker": "SITM",
+    "bbg": "SITM US Equity",
+    "category": "Technology",
+    "raw": "SITM US"
+  },
+  {
+    "ticker": "TSEM",
+    "bbg": "TSEM US Equity",
+    "category": "Technology",
+    "raw": "TSEM US"
+  },
+  {
+    "ticker": "MKSI",
+    "bbg": "MKSI US Equity",
+    "category": "Technology",
+    "raw": "MKSI US"
+  },
+  {
+    "ticker": "FN",
+    "bbg": "FN US Equity",
+    "category": "Technology",
+    "raw": "FN US"
+  },
+  {
+    "ticker": "ONTO",
+    "bbg": "ONTO US Equity",
+    "category": "Technology",
+    "raw": "ONTO US"
+  },
+  {
+    "ticker": "NVMI",
+    "bbg": "NVMI US Equity",
+    "category": "Technology",
+    "raw": "NVMI US"
+  },
+  {
+    "ticker": "CAMT",
+    "bbg": "CAMT US Equity",
+    "category": "Technology",
+    "raw": "CAMT US"
+  },
+  {
+    "ticker": "UMC",
+    "bbg": "UMC US Equity",
+    "category": "Technology",
+    "raw": "UMC US"
+  },
+  {
+    "ticker": "BE",
+    "bbg": "BE US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "BE US"
+  },
+  {
+    "ticker": "TLN",
+    "bbg": "TLN US Equity",
+    "category": "Utilities",
+    "raw": "TLN US"
+  },
+  {
+    "ticker": "NVT",
+    "bbg": "NVT US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "NVT US"
+  },
+  {
+    "ticker": "8035",
+    "bbg": "8035 JP Equity",
+    "category": "Technology",
+    "raw": "8035 JP"
+  },
+  {
+    "ticker": "6857",
+    "bbg": "6857 JP Equity",
+    "category": "Technology",
+    "raw": "6857 JP"
+  },
+  {
+    "ticker": "6146",
+    "bbg": "6146 JP Equity",
+    "category": "Technology",
+    "raw": "6146 JP"
+  },
+  {
+    "ticker": "285A",
+    "bbg": "285A JP Equity",
+    "category": "Technology",
+    "raw": "285A JP"
+  },
+  {
+    "ticker": "2317",
+    "bbg": "2317 TT Equity",
+    "category": "Technology",
+    "raw": "2317 TT"
+  },
+  {
+    "ticker": "9984",
+    "bbg": "9984 JP Equity",
+    "category": "Technology",
+    "raw": "9984 JP"
+  },
+  {
+    "ticker": "981",
+    "bbg": "981 HK Equity",
+    "category": "China equities",
+    "raw": "981 HK"
+  },
+  {
+    "ticker": "EHC",
+    "bbg": "EHC US Equity",
+    "category": "Healthcare providers",
+    "raw": "EHC US"
+  },
+  {
+    "ticker": "ARDT",
+    "bbg": "ARDT US Equity",
+    "category": "Healthcare providers",
+    "raw": "ARDT US"
+  },
+  {
+    "ticker": "ACHC",
+    "bbg": "ACHC US Equity",
+    "category": "Healthcare providers",
+    "raw": "ACHC US"
+  },
+  {
+    "ticker": "SGRY",
+    "bbg": "SGRY US Equity",
+    "category": "Healthcare providers",
+    "raw": "SGRY US"
+  },
+  {
+    "ticker": "KNSL",
+    "bbg": "KNSL US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "KNSL US"
+  },
+  {
+    "ticker": "RLI",
+    "bbg": "RLI US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "RLI US"
+  },
+  {
+    "ticker": "RYAN",
+    "bbg": "RYAN US Equity",
+    "category": "Insurance Brokers / Consultants",
+    "raw": "RYAN US"
+  },
+  {
+    "ticker": "CRBG",
+    "bbg": "CRBG US Equity",
+    "category": "Financials and related",
+    "raw": "CRBG US"
+  },
+  {
+    "ticker": "EQH",
+    "bbg": "EQH US Equity",
+    "category": "Financials and related",
+    "raw": "EQH US"
+  },
+  {
+    "ticker": "PGHN",
+    "bbg": "PGHN SW Equity",
+    "category": "Financials and related",
+    "raw": "PGHN SW"
+  },
+  {
+    "ticker": "CVC",
+    "bbg": "CVC NA Equity",
+    "category": "Financials and related",
+    "raw": "CVC NA"
+  },
+  {
+    "ticker": "PAG",
+    "bbg": "PAG US Equity",
+    "category": "Autos",
+    "raw": "PAG US"
+  },
+  {
+    "ticker": "OPEN",
+    "bbg": "OPEN US Equity",
+    "category": "Real Estate",
+    "raw": "OPEN US"
+  },
+  {
+    "ticker": "FTAI",
+    "bbg": "FTAI US Equity",
+    "category": "Aerospace / defense",
+    "raw": "FTAI US"
+  },
+  {
+    "ticker": "CW",
+    "bbg": "CW US Equity",
+    "category": "Aerospace / defense",
+    "raw": "CW US"
+  },
+  {
+    "ticker": "ATI",
+    "bbg": "ATI US Equity",
+    "category": "Aerospace / defense",
+    "raw": "ATI US"
+  },
+  {
+    "ticker": "BWXT",
+    "bbg": "BWXT US Equity",
+    "category": "Aerospace / defense",
+    "raw": "BWXT US"
+  },
+  {
+    "ticker": "MTX",
+    "bbg": "MTX GY Equity",
+    "category": "Aerospace / defense",
+    "raw": "MTX GY"
+  },
+  {
+    "ticker": "WCN",
+    "bbg": "WCN US Equity",
+    "category": "Recurring services",
+    "raw": "WCN US"
+  },
+  {
+    "ticker": "RACE",
+    "bbg": "RACE US Equity",
+    "category": "Luxury / fashion",
+    "raw": "RACE US"
+  },
+  {
+    "ticker": "LSEG",
+    "bbg": "LSEG LN Equity",
+    "category": "Data / Information Svc",
+    "raw": "LSEG LN"
+  },
+  {
+    "ticker": "DB1",
+    "bbg": "DB1 GY Equity",
+    "category": "Financials and related",
+    "raw": "DB1 GY"
+  },
+  {
+    "ticker": "REL",
+    "bbg": "REL LN Equity",
+    "category": "Data / Information Svc",
+    "raw": "REL LN"
+  },
+  {
+    "ticker": "WKL",
+    "bbg": "WKL NA Equity",
+    "category": "Data / Information Svc",
+    "raw": "WKL NA"
+  },
+  {
+    "ticker": "SU",
+    "bbg": "SU FP Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "SU FP"
+  },
+  {
+    "ticker": "MANH",
+    "bbg": "MANH US Equity",
+    "category": "Software",
+    "raw": "MANH US"
+  },
+  {
+    "ticker": "BSY",
+    "bbg": "BSY US Equity",
+    "category": "Software",
+    "raw": "BSY US"
+  },
+  {
+    "ticker": "EVR",
+    "bbg": "EVR US Equity",
+    "category": "Financials and related",
+    "raw": "EVR US"
+  },
+  {
+    "ticker": "HLI",
+    "bbg": "HLI US Equity",
+    "category": "Financials and related",
+    "raw": "HLI US"
+  },
+  {
+    "ticker": "PJT",
+    "bbg": "PJT US Equity",
+    "category": "Financials and related",
+    "raw": "PJT US"
+  },
+  {
+    "ticker": "TXRH",
+    "bbg": "TXRH US Equity",
+    "category": "Food / Restaurants",
+    "raw": "TXRH US"
+  },
+  {
+    "ticker": "VIK",
+    "bbg": "VIK US Equity",
+    "category": "Travel / tourism",
+    "raw": "VIK US"
+  },
+  {
+    "ticker": "HUBS",
+    "bbg": "HUBS US Equity",
+    "category": "Software",
+    "raw": "HUBS US"
+  },
+  {
+    "ticker": "IOT",
+    "bbg": "IOT US Equity",
+    "category": "Software",
+    "raw": "IOT US"
+  },
+  {
+    "ticker": "PCOR",
+    "bbg": "PCOR US Equity",
+    "category": "Software",
+    "raw": "PCOR US"
+  },
+  {
+    "ticker": "NTNX",
+    "bbg": "NTNX US Equity",
+    "category": "Software",
+    "raw": "NTNX US"
+  },
+  {
+    "ticker": "RBRK",
+    "bbg": "RBRK US Equity",
+    "category": "Software",
+    "raw": "RBRK US"
+  },
+  {
+    "ticker": "OKTA",
+    "bbg": "OKTA US Equity",
+    "category": "Software",
+    "raw": "OKTA US"
+  },
+  {
+    "ticker": "P",
+    "bbg": "P US Equity",
+    "category": "Technology",
+    "raw": "P US"
+  },
+  {
+    "ticker": "VYLR",
+    "bbg": "VYLR US Equity",
+    "category": "Materials",
+    "raw": "VYLR US"
   }
 ]
