@@ -4222,5 +4222,1139 @@
     "bbg": "IR US Equity",
     "category": "Industrial / Cyclical",
     "raw": "IR"
+  },
+  {
+    "ticker": "BRK/B",
+    "bbg": "BRK/B US Equity",
+    "category": "Financials and related",
+    "raw": "BRK/B UN"
+  },
+  {
+    "ticker": "CSCO",
+    "bbg": "CSCO US Equity",
+    "category": "Technology",
+    "raw": "CSCO UW"
+  },
+  {
+    "ticker": "AMGN",
+    "bbg": "AMGN US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "AMGN UW"
+  },
+  {
+    "ticker": "NEE",
+    "bbg": "NEE US Equity",
+    "category": "Utilities",
+    "raw": "NEE UN"
+  },
+  {
+    "ticker": "WELL",
+    "bbg": "WELL US Equity",
+    "category": "Real Estate",
+    "raw": "WELL UN"
+  },
+  {
+    "ticker": "PLD",
+    "bbg": "PLD US Equity",
+    "category": "Real Estate",
+    "raw": "PLD UN"
+  },
+  {
+    "ticker": "COP",
+    "bbg": "COP US Equity",
+    "category": "Energy",
+    "raw": "COP UN"
+  },
+  {
+    "ticker": "TT",
+    "bbg": "TT US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "TT UN"
+  },
+  {
+    "ticker": "SO",
+    "bbg": "SO US Equity",
+    "category": "Utilities",
+    "raw": "SO UN"
+  },
+  {
+    "ticker": "PWR",
+    "bbg": "PWR US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "PWR UN"
+  },
+  {
+    "ticker": "NEM",
+    "bbg": "NEM US Equity",
+    "category": "Materials",
+    "raw": "NEM UN"
+  },
+  {
+    "ticker": "CDNS",
+    "bbg": "CDNS US Equity",
+    "category": "Software",
+    "raw": "CDNS UW"
+  },
+  {
+    "ticker": "BNY",
+    "bbg": "BNY US Equity",
+    "category": "Financials and related",
+    "raw": "BNY UN"
+  },
+  {
+    "ticker": "CMI",
+    "bbg": "CMI US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "CMI UN"
+  },
+  {
+    "ticker": "DUK",
+    "bbg": "DUK US Equity",
+    "category": "Utilities",
+    "raw": "DUK UN"
+  },
+  {
+    "ticker": "WMB",
+    "bbg": "WMB US Equity",
+    "category": "Energy",
+    "raw": "WMB UN"
+  },
+  {
+    "ticker": "FCX",
+    "bbg": "FCX US Equity",
+    "category": "Materials",
+    "raw": "FCX UN"
+  },
+  {
+    "ticker": "WM",
+    "bbg": "WM US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "WM UN"
+  },
+  {
+    "ticker": "SNPS",
+    "bbg": "SNPS US Equity",
+    "category": "Software",
+    "raw": "SNPS UW"
+  },
+  {
+    "ticker": "EMR",
+    "bbg": "EMR US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "EMR UN"
+  },
+  {
+    "ticker": "ITW",
+    "bbg": "ITW US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "ITW UN"
+  },
+  {
+    "ticker": "COHR",
+    "bbg": "COHR US Equity",
+    "category": "Technology",
+    "raw": "COHR UN"
+  },
+  {
+    "ticker": "AEP",
+    "bbg": "AEP US Equity",
+    "category": "Utilities",
+    "raw": "AEP UW"
+  },
+  {
+    "ticker": "CL",
+    "bbg": "CL US Equity",
+    "category": "Cons. staples",
+    "raw": "CL UN"
+  },
+  {
+    "ticker": "SPG",
+    "bbg": "SPG US Equity",
+    "category": "Real Estate",
+    "raw": "SPG UN"
+  },
+  {
+    "ticker": "MPWR",
+    "bbg": "MPWR US Equity",
+    "category": "Technology",
+    "raw": "MPWR UW"
+  },
+  {
+    "ticker": "EOG",
+    "bbg": "EOG US Equity",
+    "category": "Energy",
+    "raw": "EOG UN"
+  },
+  {
+    "ticker": "TER",
+    "bbg": "TER US Equity",
+    "category": "Technology",
+    "raw": "TER UW"
+  },
+  {
+    "ticker": "ALAB",
+    "bbg": "ALAB US Equity",
+    "category": "Technology",
+    "raw": "ALAB UW"
+  },
+  {
+    "ticker": "FIX",
+    "bbg": "FIX US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "FIX UN"
+  },
+  {
+    "ticker": "NSC",
+    "bbg": "NSC US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "NSC UN"
+  },
+  {
+    "ticker": "DLR",
+    "bbg": "DLR US Equity",
+    "category": "Real Estate",
+    "raw": "DLR UN"
+  },
+  {
+    "ticker": "WBD",
+    "bbg": "WBD US Equity",
+    "category": "Media content",
+    "raw": "WBD UW"
+  },
+  {
+    "ticker": "CIEN",
+    "bbg": "CIEN US Equity",
+    "category": "Technology",
+    "raw": "CIEN UN"
+  },
+  {
+    "ticker": "BSX",
+    "bbg": "BSX US Equity",
+    "category": "Healthcare providers",
+    "raw": "BSX UN"
+  },
+  {
+    "ticker": "RSG",
+    "bbg": "RSG US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "RSG UN"
+  },
+  {
+    "ticker": "NBIS",
+    "bbg": "NBIS US Equity",
+    "category": "Software",
+    "raw": "NBIS UW"
+  },
+  {
+    "ticker": "LITE",
+    "bbg": "LITE US Equity",
+    "category": "Technology",
+    "raw": "LITE UW"
+  },
+  {
+    "ticker": "CARR",
+    "bbg": "CARR US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "CARR UN"
+  },
+  {
+    "ticker": "D",
+    "bbg": "D US Equity",
+    "category": "Utilities",
+    "raw": "D UN"
+  },
+  {
+    "ticker": "SRE",
+    "bbg": "SRE US Equity",
+    "category": "Utilities",
+    "raw": "SRE UN"
+  },
+  {
+    "ticker": "TRGP",
+    "bbg": "TRGP US Equity",
+    "category": "Energy",
+    "raw": "TRGP UN"
+  },
+  {
+    "ticker": "O",
+    "bbg": "O US Equity",
+    "category": "Real Estate",
+    "raw": "O UN"
+  },
+  {
+    "ticker": "BKR",
+    "bbg": "BKR US Equity",
+    "category": "Energy",
+    "raw": "BKR UW"
+  },
+  {
+    "ticker": "NUE",
+    "bbg": "NUE US Equity",
+    "category": "Materials",
+    "raw": "NUE UN"
+  },
+  {
+    "ticker": "OKE",
+    "bbg": "OKE US Equity",
+    "category": "Energy",
+    "raw": "OKE UN"
+  },
+  {
+    "ticker": "CRWV",
+    "bbg": "CRWV US Equity",
+    "category": "Software",
+    "raw": "CRWV UW"
+  },
+  {
+    "ticker": "ETR",
+    "bbg": "ETR US Equity",
+    "category": "Utilities",
+    "raw": "ETR UN"
+  },
+  {
+    "ticker": "CTVA",
+    "bbg": "CTVA US Equity",
+    "category": "Materials",
+    "raw": "CTVA UN"
+  },
+  {
+    "ticker": "LHX",
+    "bbg": "LHX US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "LHX UN"
+  },
+  {
+    "ticker": "ROK",
+    "bbg": "ROK US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "ROK UN"
+  },
+  {
+    "ticker": "EW",
+    "bbg": "EW US Equity",
+    "category": "Healthcare providers",
+    "raw": "EW UN"
+  },
+  {
+    "ticker": "FANG",
+    "bbg": "FANG US Equity",
+    "category": "Energy",
+    "raw": "FANG UW"
+  },
+  {
+    "ticker": "FER",
+    "bbg": "FER US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "FER UW"
+  },
+  {
+    "ticker": "OXY",
+    "bbg": "OXY US Equity",
+    "category": "Energy",
+    "raw": "OXY UN"
+  },
+  {
+    "ticker": "XEL",
+    "bbg": "XEL US Equity",
+    "category": "Utilities",
+    "raw": "XEL UW"
+  },
+  {
+    "ticker": "FITB",
+    "bbg": "FITB US Equity",
+    "category": "Banks",
+    "raw": "FITB UN"
+  },
+  {
+    "ticker": "RKLB",
+    "bbg": "RKLB US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "RKLB UR"
+  },
+  {
+    "ticker": "DVN",
+    "bbg": "DVN US Equity",
+    "category": "Energy",
+    "raw": "DVN UN"
+  },
+  {
+    "ticker": "EXC",
+    "bbg": "EXC US Equity",
+    "category": "Utilities",
+    "raw": "EXC UW"
+  },
+  {
+    "ticker": "DHI",
+    "bbg": "DHI US Equity",
+    "category": "Consumer discretionary",
+    "raw": "DHI UN"
+  },
+  {
+    "ticker": "ODFL",
+    "bbg": "ODFL US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "ODFL UW"
+  },
+  {
+    "ticker": "GRMN",
+    "bbg": "GRMN US Equity",
+    "category": "Consumer discretionary",
+    "raw": "GRMN UN"
+  },
+  {
+    "ticker": "CCEP",
+    "bbg": "CCEP US Equity",
+    "category": "Cons. staples",
+    "raw": "CCEP UW"
+  },
+  {
+    "ticker": "KDP",
+    "bbg": "KDP US Equity",
+    "category": "Cons. staples",
+    "raw": "KDP UW"
+  },
+  {
+    "ticker": "AMP",
+    "bbg": "AMP US Equity",
+    "category": "Financials and related",
+    "raw": "AMP UN"
+  },
+  {
+    "ticker": "VTR",
+    "bbg": "VTR US Equity",
+    "category": "Real Estate",
+    "raw": "VTR UN"
+  },
+  {
+    "ticker": "BDX",
+    "bbg": "BDX US Equity",
+    "category": "Healthcare providers",
+    "raw": "BDX UN"
+  },
+  {
+    "ticker": "VMC",
+    "bbg": "VMC US Equity",
+    "category": "Materials",
+    "raw": "VMC UN"
+  },
+  {
+    "ticker": "PEG",
+    "bbg": "PEG US Equity",
+    "category": "Utilities",
+    "raw": "PEG UN"
+  },
+  {
+    "ticker": "ED",
+    "bbg": "ED US Equity",
+    "category": "Utilities",
+    "raw": "ED UN"
+  },
+  {
+    "ticker": "ADSK",
+    "bbg": "ADSK US Equity",
+    "category": "Software",
+    "raw": "ADSK UW"
+  },
+  {
+    "ticker": "JBL",
+    "bbg": "JBL US Equity",
+    "category": "Technology",
+    "raw": "JBL UN"
+  },
+  {
+    "ticker": "ALNY",
+    "bbg": "ALNY US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "ALNY UW"
+  },
+  {
+    "ticker": "TKO",
+    "bbg": "TKO US Equity",
+    "category": "Media content",
+    "raw": "TKO UN"
+  },
+  {
+    "ticker": "EME",
+    "bbg": "EME US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "EME UN"
+  },
+  {
+    "ticker": "MLM",
+    "bbg": "MLM US Equity",
+    "category": "Materials",
+    "raw": "MLM UN"
+  },
+  {
+    "ticker": "WEC",
+    "bbg": "WEC US Equity",
+    "category": "Utilities",
+    "raw": "WEC UN"
+  },
+  {
+    "ticker": "PCG",
+    "bbg": "PCG US Equity",
+    "category": "Utilities",
+    "raw": "PCG UN"
+  },
+  {
+    "ticker": "HBAN",
+    "bbg": "HBAN US Equity",
+    "category": "Banks",
+    "raw": "HBAN UW"
+  },
+  {
+    "ticker": "KVUE",
+    "bbg": "KVUE US Equity",
+    "category": "Cons. staples",
+    "raw": "KVUE UN"
+  },
+  {
+    "ticker": "ADM",
+    "bbg": "ADM US Equity",
+    "category": "Cons. staples",
+    "raw": "ADM UN"
+  },
+  {
+    "ticker": "STLD",
+    "bbg": "STLD US Equity",
+    "category": "Materials",
+    "raw": "STLD UW"
+  },
+  {
+    "ticker": "KMB",
+    "bbg": "KMB US Equity",
+    "category": "Cons. staples",
+    "raw": "KMB UW"
+  },
+  {
+    "ticker": "TRI",
+    "bbg": "TRI US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "TRI UW"
+  },
+  {
+    "ticker": "Q",
+    "bbg": "Q US Equity",
+    "category": "Technology",
+    "raw": "Q UN"
+  },
+  {
+    "ticker": "ZTS",
+    "bbg": "ZTS US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "ZTS UN"
+  },
+  {
+    "ticker": "NTRS",
+    "bbg": "NTRS US Equity",
+    "category": "Financials and related",
+    "raw": "NTRS UW"
+  },
+  {
+    "ticker": "AEE",
+    "bbg": "AEE US Equity",
+    "category": "Utilities",
+    "raw": "AEE UN"
+  },
+  {
+    "ticker": "LVS",
+    "bbg": "LVS US Equity",
+    "category": "Travel / tourism",
+    "raw": "LVS UN"
+  },
+  {
+    "ticker": "DOV",
+    "bbg": "DOV US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "DOV UN"
+  },
+  {
+    "ticker": "MSTR",
+    "bbg": "MSTR US Equity",
+    "category": "Software",
+    "raw": "MSTR UW"
+  },
+  {
+    "ticker": "NTAP",
+    "bbg": "NTAP US Equity",
+    "category": "Technology",
+    "raw": "NTAP UW"
+  },
+  {
+    "ticker": "CFG",
+    "bbg": "CFG US Equity",
+    "category": "Banks",
+    "raw": "CFG UN"
+  },
+  {
+    "ticker": "RJF",
+    "bbg": "RJF US Equity",
+    "category": "Financials and related",
+    "raw": "RJF UN"
+  },
+  {
+    "ticker": "GEHC",
+    "bbg": "GEHC US Equity",
+    "category": "Healthcare providers",
+    "raw": "GEHC UW"
+  },
+  {
+    "ticker": "RMD",
+    "bbg": "RMD US Equity",
+    "category": "Healthcare providers",
+    "raw": "RMD UN"
+  },
+  {
+    "ticker": "VICI",
+    "bbg": "VICI US Equity",
+    "category": "Real Estate",
+    "raw": "VICI UN"
+  },
+  {
+    "ticker": "ATO",
+    "bbg": "ATO US Equity",
+    "category": "Utilities",
+    "raw": "ATO UN"
+  },
+  {
+    "ticker": "CNP",
+    "bbg": "CNP US Equity",
+    "category": "Utilities",
+    "raw": "CNP UN"
+  },
+  {
+    "ticker": "EIX",
+    "bbg": "EIX US Equity",
+    "category": "Utilities",
+    "raw": "EIX UN"
+  },
+  {
+    "ticker": "OTIS",
+    "bbg": "OTIS US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "OTIS UN"
+  },
+  {
+    "ticker": "HUBB",
+    "bbg": "HUBB US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "HUBB UN"
+  },
+  {
+    "ticker": "XYL",
+    "bbg": "XYL US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "XYL UN"
+  },
+  {
+    "ticker": "CINF",
+    "bbg": "CINF US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "CINF UW"
+  },
+  {
+    "ticker": "PPL",
+    "bbg": "PPL US Equity",
+    "category": "Utilities",
+    "raw": "PPL UN"
+  },
+  {
+    "ticker": "FE",
+    "bbg": "FE US Equity",
+    "category": "Utilities",
+    "raw": "FE UN"
+  },
+  {
+    "ticker": "ECHO",
+    "bbg": "ECHO US Equity",
+    "category": "Media content",
+    "raw": "ECHO UW"
+  },
+  {
+    "ticker": "ES",
+    "bbg": "ES US Equity",
+    "category": "Utilities",
+    "raw": "ES UN"
+  },
+  {
+    "ticker": "PHM",
+    "bbg": "PHM US Equity",
+    "category": "Consumer discretionary",
+    "raw": "PHM UN"
+  },
+  {
+    "ticker": "AVB",
+    "bbg": "AVB US Equity",
+    "category": "Real Estate",
+    "raw": "AVB UN"
+  },
+  {
+    "ticker": "RF",
+    "bbg": "RF US Equity",
+    "category": "Banks",
+    "raw": "RF UN"
+  },
+  {
+    "ticker": "KEY",
+    "bbg": "KEY US Equity",
+    "category": "Banks",
+    "raw": "KEY UN"
+  },
+  {
+    "ticker": "AWK",
+    "bbg": "AWK US Equity",
+    "category": "Utilities",
+    "raw": "AWK UN"
+  },
+  {
+    "ticker": "WST",
+    "bbg": "WST US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "WST UN"
+  },
+  {
+    "ticker": "SW",
+    "bbg": "SW US Equity",
+    "category": "Materials",
+    "raw": "SW UN"
+  },
+  {
+    "ticker": "DRI",
+    "bbg": "DRI US Equity",
+    "category": "Travel / tourism",
+    "raw": "DRI UN"
+  },
+  {
+    "ticker": "FDXF",
+    "bbg": "FDXF US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "FDXF UN"
+  },
+  {
+    "ticker": "CMS",
+    "bbg": "CMS US Equity",
+    "category": "Utilities",
+    "raw": "CMS UN"
+  },
+  {
+    "ticker": "MRNA",
+    "bbg": "MRNA US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "MRNA UW"
+  },
+  {
+    "ticker": "CHD",
+    "bbg": "CHD US Equity",
+    "category": "Cons. staples",
+    "raw": "CHD UN"
+  },
+  {
+    "ticker": "L",
+    "bbg": "L US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "L UN"
+  },
+  {
+    "ticker": "PFG",
+    "bbg": "PFG US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "PFG UW"
+  },
+  {
+    "ticker": "NI",
+    "bbg": "NI US Equity",
+    "category": "Utilities",
+    "raw": "NI UN"
+  },
+  {
+    "ticker": "FFIV",
+    "bbg": "FFIV US Equity",
+    "category": "Technology",
+    "raw": "FFIV UW"
+  },
+  {
+    "ticker": "INCY",
+    "bbg": "INCY US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "INCY UW"
+  },
+  {
+    "ticker": "VLTO",
+    "bbg": "VLTO US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "VLTO UN"
+  },
+  {
+    "ticker": "BG",
+    "bbg": "BG US Equity",
+    "category": "Cons. staples",
+    "raw": "BG UN"
+  },
+  {
+    "ticker": "EXE",
+    "bbg": "EXE US Equity",
+    "category": "Energy",
+    "raw": "EXE UW"
+  },
+  {
+    "ticker": "STE",
+    "bbg": "STE US Equity",
+    "category": "Healthcare providers",
+    "raw": "STE UN"
+  },
+  {
+    "ticker": "TSN",
+    "bbg": "TSN US Equity",
+    "category": "Cons. staples",
+    "raw": "TSN UN"
+  },
+  {
+    "ticker": "EVRG",
+    "bbg": "EVRG US Equity",
+    "category": "Utilities",
+    "raw": "EVRG UW"
+  },
+  {
+    "ticker": "AMCR",
+    "bbg": "AMCR US Equity",
+    "category": "Materials",
+    "raw": "AMCR UN"
+  },
+  {
+    "ticker": "LII",
+    "bbg": "LII US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "LII UN"
+  },
+  {
+    "ticker": "FOX",
+    "bbg": "FOX US Equity",
+    "category": "Media content",
+    "raw": "FOX UW"
+  },
+  {
+    "ticker": "LNT",
+    "bbg": "LNT US Equity",
+    "category": "Utilities",
+    "raw": "LNT UW"
+  },
+  {
+    "ticker": "DD",
+    "bbg": "DD US Equity",
+    "category": "Materials",
+    "raw": "DD UN"
+  },
+  {
+    "ticker": "VTRS",
+    "bbg": "VTRS US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "VTRS UW"
+  },
+  {
+    "ticker": "WY",
+    "bbg": "WY US Equity",
+    "category": "Real Estate",
+    "raw": "WY UN"
+  },
+  {
+    "ticker": "ESS",
+    "bbg": "ESS US Equity",
+    "category": "Real Estate",
+    "raw": "ESS UN"
+  },
+  {
+    "ticker": "LYB",
+    "bbg": "LYB US Equity",
+    "category": "Materials",
+    "raw": "LYB UN"
+  },
+  {
+    "ticker": "KIM",
+    "bbg": "KIM US Equity",
+    "category": "Real Estate",
+    "raw": "KIM UN"
+  },
+  {
+    "ticker": "HST",
+    "bbg": "HST US Equity",
+    "category": "Real Estate",
+    "raw": "HST UW"
+  },
+  {
+    "ticker": "GNRC",
+    "bbg": "GNRC US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "GNRC UN"
+  },
+  {
+    "ticker": "ALB",
+    "bbg": "ALB US Equity",
+    "category": "Materials",
+    "raw": "ALB UN"
+  },
+  {
+    "ticker": "AKAM",
+    "bbg": "AKAM US Equity",
+    "category": "Software",
+    "raw": "AKAM UW"
+  },
+  {
+    "ticker": "TSCO",
+    "bbg": "TSCO US Equity",
+    "category": "Retailers",
+    "raw": "TSCO UW"
+  },
+  {
+    "ticker": "BR",
+    "bbg": "BR US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "BR UN"
+  },
+  {
+    "ticker": "CF",
+    "bbg": "CF US Equity",
+    "category": "Materials",
+    "raw": "CF UN"
+  },
+  {
+    "ticker": "MAA",
+    "bbg": "MAA US Equity",
+    "category": "Real Estate",
+    "raw": "MAA UN"
+  },
+  {
+    "ticker": "TXT",
+    "bbg": "TXT US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "TXT UN"
+  },
+  {
+    "ticker": "REG",
+    "bbg": "REG US Equity",
+    "category": "Real Estate",
+    "raw": "REG UW"
+  },
+  {
+    "ticker": "NWS",
+    "bbg": "NWS US Equity",
+    "category": "Media content",
+    "raw": "NWS UW"
+  },
+  {
+    "ticker": "NWSA",
+    "bbg": "NWSA US Equity",
+    "category": "Media content",
+    "raw": "NWSA UW"
+  },
+  {
+    "ticker": "DOC",
+    "bbg": "DOC US Equity",
+    "category": "Real Estate",
+    "raw": "DOC UN"
+  },
+  {
+    "ticker": "GEN",
+    "bbg": "GEN US Equity",
+    "category": "Software",
+    "raw": "GEN UW"
+  },
+  {
+    "ticker": "EG",
+    "bbg": "EG US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "EG UN"
+  },
+  {
+    "ticker": "SOLV",
+    "bbg": "SOLV US Equity",
+    "category": "Healthcare providers",
+    "raw": "SOLV UN"
+  },
+  {
+    "ticker": "PTC",
+    "bbg": "PTC US Equity",
+    "category": "Software",
+    "raw": "PTC UW"
+  },
+  {
+    "ticker": "AIZ",
+    "bbg": "AIZ US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "AIZ UN"
+  },
+  {
+    "ticker": "APTV",
+    "bbg": "APTV US Equity",
+    "category": "Autos",
+    "raw": "APTV UN"
+  },
+  {
+    "ticker": "LDOS",
+    "bbg": "LDOS US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "LDOS UN"
+  },
+  {
+    "ticker": "PNW",
+    "bbg": "PNW US Equity",
+    "category": "Utilities",
+    "raw": "PNW UN"
+  },
+  {
+    "ticker": "BF/B",
+    "bbg": "BF/B US Equity",
+    "category": "Cons. staples",
+    "raw": "BF/B UN"
+  },
+  {
+    "ticker": "UDR",
+    "bbg": "UDR US Equity",
+    "category": "Real Estate",
+    "raw": "UDR UN"
+  },
+  {
+    "ticker": "RVTY",
+    "bbg": "RVTY US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "RVTY UN"
+  },
+  {
+    "ticker": "PNR",
+    "bbg": "PNR US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "PNR UN"
+  },
+  {
+    "ticker": "ERIE",
+    "bbg": "ERIE US Equity",
+    "category": "Insurance and reinsurance",
+    "raw": "ERIE UW"
+  },
+  {
+    "ticker": "SJM",
+    "bbg": "SJM US Equity",
+    "category": "Cons. staples",
+    "raw": "SJM UN"
+  },
+  {
+    "ticker": "HAS",
+    "bbg": "HAS US Equity",
+    "category": "Consumer discretionary",
+    "raw": "HAS UW"
+  },
+  {
+    "ticker": "TRMB",
+    "bbg": "TRMB US Equity",
+    "category": "Software",
+    "raw": "TRMB UW"
+  },
+  {
+    "ticker": "APA",
+    "bbg": "APA US Equity",
+    "category": "Energy",
+    "raw": "APA UW"
+  },
+  {
+    "ticker": "CLX",
+    "bbg": "CLX US Equity",
+    "category": "Cons. staples",
+    "raw": "CLX UN"
+  },
+  {
+    "ticker": "CPT",
+    "bbg": "CPT US Equity",
+    "category": "Real Estate",
+    "raw": "CPT UN"
+  },
+  {
+    "ticker": "BAX",
+    "bbg": "BAX US Equity",
+    "category": "Healthcare providers",
+    "raw": "BAX UN"
+  },
+  {
+    "ticker": "TECH",
+    "bbg": "TECH US Equity",
+    "category": "Pharma / Med Devices",
+    "raw": "TECH UW"
+  },
+  {
+    "ticker": "HII",
+    "bbg": "HII US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "HII UN"
+  },
+  {
+    "ticker": "PSKY",
+    "bbg": "PSKY US Equity",
+    "category": "Media content",
+    "raw": "PSKY UW"
+  },
+  {
+    "ticker": "FRT",
+    "bbg": "FRT US Equity",
+    "category": "Real Estate",
+    "raw": "FRT UN"
+  },
+  {
+    "ticker": "GDDY",
+    "bbg": "GDDY US Equity",
+    "category": "Software",
+    "raw": "GDDY UN"
+  },
+  {
+    "ticker": "AES",
+    "bbg": "AES US Equity",
+    "category": "Utilities",
+    "raw": "AES UN"
+  },
+  {
+    "ticker": "BXP",
+    "bbg": "BXP US Equity",
+    "category": "Real Estate",
+    "raw": "BXP UN"
+  },
+  {
+    "ticker": "NCLH",
+    "bbg": "NCLH US Equity",
+    "category": "Travel / tourism",
+    "raw": "NCLH UN"
+  },
+  {
+    "ticker": "HSIC",
+    "bbg": "HSIC US Equity",
+    "category": "Healthcare providers",
+    "raw": "HSIC UW"
+  },
+  {
+    "ticker": "ARE",
+    "bbg": "ARE US Equity",
+    "category": "Real Estate",
+    "raw": "ARE UN"
+  },
+  {
+    "ticker": "IT",
+    "bbg": "IT US Equity",
+    "category": "Software",
+    "raw": "IT UN"
+  },
+  {
+    "ticker": "AOS",
+    "bbg": "AOS US Equity",
+    "category": "Industrial / Cyclical",
+    "raw": "AOS UN"
+  },
+  {
+    "ticker": "MOS",
+    "bbg": "MOS US Equity",
+    "category": "Materials",
+    "raw": "MOS UN"
+  },
+  {
+    "ticker": "CAG",
+    "bbg": "CAG US Equity",
+    "category": "Cons. staples",
+    "raw": "CAG UN"
   }
 ]
