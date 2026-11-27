@@ -1,0 +1,976 @@
+Ticker,Group,Category,GICS Sector,GICS Industry,EPS Type,FYE,Price,PE_CY2026,PE_CY2027,PE_CY2028,Return_YTD,Return_3m,Return_12m
+HCA,Portfolio,,Health Care,Health Care Equipment & Servic,Adj,Dec,500.97,,,,+7.3%,+19.5%,-2.7%
+TSM,Portfolio,,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,353.34,,,,+16.3%,-17.3%,+21.9%
+AVGO,Portfolio,,Information Technology,Semiconductors & Semiconductor,GAAP,Oct,312.34,,,,-9.8%,-15.9%,-21.4%
+NVDA,Portfolio,,Information Technology,Semiconductors & Semiconductor,GAAP,Jan,150.49,,,,-19.3%,-34.0%,-16.5%
+META,Portfolio,,Communication Services,Media & Entertainment,GAAP,Dec,628.96,,,,-4.7%,+10.1%,-0.7%
+AMZN,Portfolio,,Consumer Discretionary,Consumer Discretionary Distrib,GAAP,Dec,254.12,,,,+10.1%,-0.8%,+10.9%
+JPM,Portfolio,,Financials,Banks,GAAP,Dec,322.96,,,,+0.2%,-8.8%,+5.0%
+APO,Portfolio,,Financials,Financial Services,Adj,Dec,122.97,,,,-15.1%,-7.8%,-5.6%
+PGR,Portfolio,,Financials,Insurance,Adj,Dec,239.14,,,,+11.6%,+9.9%,+10.9%
+CVNA,Portfolio,,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,70.08,,,,-17.0%,-5.4%,-1.9%
+APP,Portfolio,,Communication Services,Media & Entertainment,Adj,Dec,399.21,,,,-40.8%,+27.7%,-31.9%
+MSFT,Portfolio,,Information Technology,Software & Services,GAAP,Jun,492.85,,,,+1.9%,-2.4%,+1.5%
+GOOG,Watchlist,,Communication Services,Media & Entertainment,GAAP,Dec,272.44,,,,-13.2%,-19.3%,-14.9%
+MU,Watchlist,,Information Technology,Semiconductors & Semiconductor,GAAP,Aug,646.95,,,,+126.7%,-30.8%,+181.0%
+HOOD,Watchlist,,Financials,Financial Services,Adj,Dec,67.92,,,,-39.9%,-38.1%,-47.0%
+TDG,Watchlist,,Industrials,Capital Goods,Adj,Sep,1175.32,,,,-11.6%,-0.9%,-13.3%
+GE,Watchlist,,Industrials,Capital Goods,GAAP,Dec,323.94,,,,+5.2%,-5.5%,+9.2%
+LRCX,Watchlist,,Information Technology,Semiconductors & Semiconductor,GAAP,Jun,192.69,,,,+12.6%,-39.5%,+24.2%
+DASH,Watchlist,,Consumer Discretionary,Consumer Services,Adj,Dec,167.9,,,,-25.9%,-27.6%,-14.3%
+UBER,Watchlist,,Industrials,Transportation,Adj,Dec,66.63,,,,-18.5%,-13.4%,-22.2%
+LLY,Watchlist,,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,1392.38,,,,+29.6%,+18.4%,+26.1%
+V,Watchlist,,Financials,Financial Services,GAAP,Sep,429.56,,,,+22.5%,+13.1%,+28.7%
+BX,Watchlist,,Financials,Financial Services,Adj,Dec,121.96,,,,-20.9%,-15.1%,-15.8%
+BKNG,Watchlist,,Consumer Discretionary,Consumer Services,Adj,Dec,150.39,,,,-29.8%,-25.8%,-23.5%
+HLT,Watchlist,,Consumer Discretionary,Consumer Services,Adj,Dec,369.94,,,,+28.8%,+13.6%,+29.5%
+IBKR,Watchlist,,Financials,Financial Services,Adj,Dec,78.23,,,,+21.6%,-19.0%,+21.9%
+NET,Watchlist,,Information Technology,Software & Services,Adj,Dec,296.79,,,,+50.5%,-3.7%,+50.7%
+COST,Watchlist,,Consumer Staples,Consumer Staples Distribution,GAAP,Aug,1097.81,,,,+30.9%,+20.8%,+24.3%
+TSLA,Watchlist,,Consumer Discretionary,Automobiles & Components,GAAP,Dec,400.0,,,,-11.1%,+12.7%,-6.2%
+TMO,Watchlist,,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,683.04,,,,+17.9%,+8.3%,+15.1%
+COF,Watchlist,,Financials,Financial Services,Adj,Dec,184.93,,,,-23.7%,-14.6%,-15.0%
+AON,Watchlist,,Financials,Insurance,Adj,Dec,348.43,,,,-1.3%,-0.3%,-1.2%
+MC,Watchlist,,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,400.95,,,,-37.8%,-10.4%,-36.1%
+STX,Watchlist,,Information Technology,Technology Hardware & Equipmen,Adj,Jun,509.66,,,,+85.1%,-39.8%,+87.2%
+UNH,Watchlist,,Health Care,Health Care Equipment & Servic,GAAP,Dec,351.41,,,,+6.5%,-11.0%,+6.6%
+VEEV,Watchlist,,Health Care,Health Care Equipment & Servic,Adj,Jan,271.6,,,,+21.7%,-3.7%,+12.9%
+FICO,Watchlist,,Information Technology,Software & Services,Adj,Sep,708.57,,,,-58.1%,-38.8%,-60.6%
+000660,Watchlist,,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,1110000.0,,,,+70.2%,-33.1%,+106.7%
+SNDK,Watchlist,,Information Technology,Technology Hardware & Equipmen,Adj,Jun,85.36,,,,+187.7%,-54.0%,+217.6%
+SPGI,Watchlist,,Financials,Financial Services,Adj,Dec,461.24,,,,-6.7%,+5.9%,-1.6%
+MCO,Watchlist,,Financials,Financial Services,Adj,Dec,487.94,,,,-4.5%,-4.1%,+0.2%
+SPX,Indices,Indices,,,Adj,Dec,7297.49,,,,+6.6%,-5.6%,+7.1%
+QQQ,Indices,Indices,,,GAAP,Dec,650.99,,,,+6.0%,-9.7%,+6.0%
+IWM,Indices,Indices,,,Adj,Dec,273.79,,,,+11.2%,-8.7%,+10.7%
+SOX,Indices,Indices,,,Adj,Dec,9186.706,,,,+29.7%,-22.7%,+33.2%
+IGV,Indices,Indices,,,Adj,Dec,97.53,,,,-7.7%,-11.6%,-5.3%
+AER,Extended,Uncategorized,Industrials,Capital Goods,Adj,Dec,171.2,,,,+19.1%,+15.7%,+28.7%
+MA,Extended,Uncategorized,Financials,Financial Services,GAAP,Dec,666.96,,,,+16.8%,+12.7%,+22.4%
+BRK/A,Extended,Uncategorized,Financials,Financial Services,GAAP,Dec,872790.0,,,,+15.6%,+15.5%,+13.7%
+CSU,Extended,Uncategorized,Information Technology,Software & Services,Adj,Dec,3070.25,,,,-7.2%,-1.8%,-10.3%
+DHR,Extended,Uncategorized,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,228.89,,,,-0.0%,+6.1%,+0.2%
+AAPL,Extended,Uncategorized,Information Technology,Technology Hardware & Equipmen,GAAP,Sep,358.54,,,,+31.9%,+14.0%,+29.2%
+NFLX,Extended,Uncategorized,Communication Services,Media & Entertainment,GAAP,Dec,60.93,,,,-35.0%,-23.7%,-42.6%
+QCOM,Extended,Uncategorized,Information Technology,Semiconductors & Semiconductor,Adj,Sep,179.27,,,,+4.8%,+8.8%,+8.6%
+UMG,Extended,Uncategorized,Communication Services,Media & Entertainment,Adj,Dec,17.44,,,,-21.5%,+17.4%,-20.8%
+ASML,Extended,Uncategorized,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,1198.0,,,,+30.0%,-19.4%,+33.5%
+AMAT,Extended,Uncategorized,Information Technology,Semiconductors & Semiconductor,GAAP,Oct,322.04,,,,+25.3%,-33.2%,+28.8%
+KLAC,Extended,Uncategorized,Information Technology,Semiconductors & Semiconductor,Adj,Jun,140.86,,,,+15.9%,-23.3%,+21.5%
+KKR,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,95.78,,,,-24.9%,-12.4%,-20.7%
+BAM,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,53.56,,,,+2.2%,+2.9%,+2.9%
+ARES,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,136.46,,,,-15.6%,-4.2%,-11.7%
+OWL,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,9.37,,,,-37.3%,-22.0%,-36.5%
+CG,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,40.7,,,,-31.1%,-17.3%,-23.9%
+BN,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,41.37,,,,-9.8%,-0.1%,-11.2%
+TPG,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,48.59,,,,-23.9%,-9.9%,-16.5%
+BEP,Extended,Uncategorized,Utilities,Utilities,Adj,Dec,31.35,,,,+16.2%,-3.5%,+11.0%
+BIP,Extended,Uncategorized,Utilities,Utilities,Adj,Dec,45.88,,,,+32.1%,+18.0%,+27.1%
+MAR,Extended,Uncategorized,Consumer Discretionary,Consumer Services,Adj,Dec,421.01,,,,+35.7%,+19.0%,+38.2%
+DPZ,Extended,Uncategorized,Consumer Discretionary,Consumer Services,Adj,Dec,358.3,,,,-14.0%,+7.9%,-13.8%
+CMG,Extended,Uncategorized,Consumer Discretionary,Consumer Services,Adj,Dec,37.32,,,,+0.9%,+0.3%,+9.7%
+MSCI,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,637.41,,,,+11.1%,+12.0%,+13.3%
+CSGP,Extended,Uncategorized,Real Estate,Real Estate Management & Devel,Adj,Dec,34.92,,,,-48.1%,+11.4%,-48.5%
+LPLA,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,278.77,,,,-22.0%,-22.8%,-21.2%
+SCHW,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,94.06,,,,-5.9%,-12.9%,+2.5%
+CRM,Extended,Uncategorized,Information Technology,Software & Services,Adj,Jan,198.21,,,,-25.2%,-21.4%,-13.1%
+WDAY,Extended,Uncategorized,Information Technology,Software & Services,Adj,Jan,181.93,,,,-15.3%,-6.0%,-15.5%
+ADBE,Extended,Uncategorized,Information Technology,Software & Services,Adj,Nov,234.79,,,,-32.9%,-18.8%,-26.1%
+SHOP,Extended,Uncategorized,Information Technology,Software & Services,Adj,Dec,141.78,,,,-11.9%,-8.1%,-11.0%
+GWRE,Extended,Uncategorized,Information Technology,Software & Services,Adj,Jul,150.71,,,,-25.0%,-25.1%,-29.4%
+NOW,Extended,Uncategorized,Information Technology,Software & Services,Adj,Dec,92.8,,,,-39.4%,-33.0%,-42.2%
+ELV,Extended,Uncategorized,Health Care,Health Care Equipment & Servic,Adj,Dec,393.22,,,,+12.2%,-1.5%,+16.2%
+ISRG,Extended,Uncategorized,Health Care,Health Care Equipment & Servic,Adj,Dec,430.18,,,,-24.0%,+17.2%,-25.1%
+BLDR,Extended,Uncategorized,Industrials,Capital Goods,Adj,Dec,61.93,,,,-39.8%,-7.9%,-44.6%
+FERG,Extended,Uncategorized,Industrials,Capital Goods,Adj,Jul,261.91,,,,+17.6%,+12.3%,+3.7%
+CRH,Extended,Uncategorized,Materials,Materials,Adj,Dec,98.11,,,,-21.4%,+2.6%,-18.0%
+FND,Extended,Uncategorized,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,52.92,,,,-13.1%,-0.8%,-18.3%
+WMT,Extended,Uncategorized,Consumer Staples,Consumer Staples Distribution,GAAP,Jan,133.13,,,,+19.5%,+29.7%,+22.0%
+PM,Extended,Uncategorized,Consumer Staples,"Food, Beverage & Tobacco",GAAP,Dec,187.8,,,,+17.1%,-1.4%,+20.0%
+CP,Extended,Uncategorized,Industrials,Transportation,Adj,Dec,93.94,,,,+27.6%,+0.1%,+30.3%
+CNR,Extended,Uncategorized,Industrials,Transportation,Adj,Dec,179.94,,,,+32.6%,+2.7%,+36.5%
+UNP,Extended,Uncategorized,Industrials,Transportation,Adj,Dec,297.89,,,,+28.8%,-3.2%,+29.1%
+CSX,Extended,Uncategorized,Industrials,Transportation,Adj,Dec,51.38,,,,+41.7%,-0.3%,+45.6%
+NVR,Extended,Uncategorized,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,6034.41,,,,-17.3%,-5.2%,-20.3%
+PDD,Extended,Uncategorized,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,88.43,,,,-22.0%,+4.4%,-23.6%
+MSI,Extended,Uncategorized,Information Technology,Technology Hardware & Equipmen,Adj,Dec,544.83,,,,+42.1%,+12.0%,+47.5%
+TPL,Extended,Uncategorized,Energy,Energy,Adj,Dec,263.51,,,,-8.3%,-28.7%,-8.4%
+APG,Extended,Uncategorized,Industrials,Capital Goods,Adj,Dec,46.0,,,,+20.2%,+11.5%,+17.3%
+CACC,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,499.13,,,,+12.6%,-16.9%,+10.8%
+GL,Extended,Uncategorized,Financials,Insurance,Adj,Dec,157.21,,,,+12.4%,-10.6%,+16.6%
+LAD,Extended,Uncategorized,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,303.5,,,,-8.7%,-18.2%,-4.7%
+CHTR,Extended,Uncategorized,Communication Services,Media & Entertainment,Adj,Dec,153.87,,,,-26.3%,+3.7%,-23.0%
+ABG,Extended,Uncategorized,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,208.4,,,,-10.4%,-1.1%,-11.1%
+ALRM,Extended,Uncategorized,Information Technology,Software & Services,Adj,Dec,67.57,,,,+32.4%,+17.3%,+30.7%
+OPTU,Extended,Uncategorized,Communication Services,Media & Entertainment,Adj,Dec,0.668,,,,-59.5%,-34.5%,-65.0%
+CMCSA,Extended,Uncategorized,Communication Services,Telecommunication Services,Adj,Dec,26.08,,,,-6.9%,-1.2%,+4.8%
+WRLD,Extended,Uncategorized,Financials,Financial Services,Adj,Mar,131.09,,,,-6.6%,-31.0%,-15.8%
+CARG,Extended,Uncategorized,Communication Services,Media & Entertainment,Adj,Dec,33.04,,,,-13.8%,-9.1%,-7.9%
+ARMK,Extended,Uncategorized,Consumer Discretionary,Consumer Services,Adj,Sep,58.01,,,,+57.4%,-1.5%,+55.5%
+QSR,Extended,Uncategorized,Consumer Discretionary,Consumer Services,Adj,Dec,76.66,,,,+12.4%,-1.8%,+6.1%
+W,Extended,Uncategorized,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,98.7,,,,-1.7%,-6.0%,-12.3%
+MO,Extended,Uncategorized,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,76.89,,,,+33.4%,+13.6%,+31.0%
+CI,Extended,Uncategorized,Health Care,Health Care Equipment & Servic,Adj,Dec,272.12,,,,-1.1%,-2.0%,-2.2%
+CVS,Extended,Uncategorized,Health Care,Health Care Equipment & Servic,Adj,Dec,82.61,,,,+4.1%,-11.1%,+3.4%
+SSNC,Extended,Uncategorized,Industrials,Commercial & Professional Serv,Adj,Dec,78.62,,,,-10.1%,-5.8%,-8.3%
+SPOT,Extended,Uncategorized,Communication Services,Media & Entertainment,Adj,Dec,620.38,,,,+6.8%,+17.7%,+4.7%
+BABA,Extended,Uncategorized,Consumer Discretionary,Consumer Discretionary Distrib,GAAP,Mar,89.68,,,,-38.8%,-22.9%,-43.1%
+PPLI,Extended,Uncategorized,Communication Services,Media & Entertainment,Adj,Dec,44.35,,,,+13.4%,+12.8%,+28.1%
+PYPL,Extended,Uncategorized,Financials,Financial Services,Adj,Dec,59.14,,,,+1.3%,-3.8%,-4.4%
+THC,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,286.29,,,,+44.1%,+6.9%,+31.7%
+UHS,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,192.96,,,,-11.5%,+11.8%,-21.0%
+CYH,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,1.86,,,,-40.4%,-36.5%,-46.1%
+DVA,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,164.49,,,,+44.8%,-8.0%,+37.0%
+LH,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,370.42,,,,+47.6%,+10.1%,+38.1%
+DGX,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,263.29,,,,+51.7%,+7.6%,+38.8%
+IDXX,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,719.23,,,,+6.3%,+31.9%,-4.9%
+ENSG,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,185.24,,,,+6.3%,+6.7%,-0.9%
+MD,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,30.64,,,,+43.2%,+14.3%,+25.3%
+AMN,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,35.47,,,,+125.1%,+1.1%,+106.0%
+EVH,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,3.96,,,,-1.0%,-13.7%,-5.7%
+HUM,Extended,Managed Care,Health Care,Health Care Equipment & Servic,Adj,Dec,405.46,,,,+58.3%,+3.3%,+64.8%
+ALHC,Extended,Managed Care,Health Care,Health Care Equipment & Servic,Adj,Dec,6.63,,,,-66.4%,-51.1%,-65.5%
+CNC,Extended,Managed Care,Health Care,Health Care Equipment & Servic,Adj,Dec,65.78,,,,+59.9%,+0.7%,+66.7%
+MOH,Extended,Managed Care,Health Care,Health Care Equipment & Servic,Adj,Dec,202.88,,,,+16.9%,+2.1%,+36.8%
+IQV,Extended,Clinical Labs,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,249.39,,,,+10.6%,-5.0%,+7.6%
+ICLR,Extended,Clinical Labs,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,201.87,,,,+10.8%,+18.9%,+9.9%
+MEDP,Extended,Clinical Labs,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,603.98,,,,+7.5%,-1.2%,-0.4%
+CRL,Extended,Clinical Labs,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,337.39,,,,+69.1%,+13.8%,+88.5%
+EHTH,Extended,Clinical Labs,Financials,Insurance,Adj,Dec,0.3479,,,,-92.4%,-69.5%,-91.5%
+TMUS,Extended,Cable / Telco,Communication Services,Telecommunication Services,Adj,Dec,170.19,,,,-16.2%,-4.3%,-17.7%
+VZ,Extended,Cable / Telco,Communication Services,Telecommunication Services,Adj,Dec,47.54,,,,+16.7%,-3.8%,+16.3%
+T,Extended,Cable / Telco,Communication Services,Telecommunication Services,Adj,Dec,23.21,,,,-6.6%,-8.7%,-10.1%
+CABO,Extended,Cable / Telco,Communication Services,Media & Entertainment,Adj,Dec,2.07,,,,-98.2%,-90.8%,-98.2%
+VOD,Extended,Cable / Telco,Communication Services,Telecommunication Services,Adj,Mar,13.6,,,,+3.0%,-14.4%,+9.0%
+DTE,Extended,Cable / Telco,Communication Services,Telecommunication Services,Adj,Dec,27.32,,,,-1.2%,-3.1%,-0.8%
+TEF,Extended,Cable / Telco,Communication Services,Telecommunication Services,Adj,Dec,3.444,,,,-1.4%,-4.3%,-8.9%
+GOOGL,Extended,Internet,Communication Services,Media & Entertainment,GAAP,Dec,274.96,,,,-12.2%,-19.3%,-14.1%
+PINS,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,20.32,,,,-21.5%,-11.2%,-20.5%
+SNAP,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,5.19,,,,-35.7%,-2.6%,-31.8%
+RDDT,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,93.83,,,,-59.2%,-39.1%,-54.8%
+ABNB,Extended,Internet,Consumer Discretionary,Consumer Services,Adj,Dec,179.16,,,,+32.0%,-2.8%,+53.5%
+EBAY,Extended,Internet,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,113.33,,,,+30.1%,+10.8%,+37.4%
+TTD,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,14.44,,,,-62.0%,+7.6%,-63.1%
+ROKU,Extended,Internet,,,Adj,Dec,160.52,,,,+48.0%,+2.7%,+67.9%
+ETSY,Extended,Internet,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,79.49,,,,+43.4%,-4.2%,+46.8%
+MTCH,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,42.57,,,,+31.8%,+3.3%,+28.1%
+U,Extended,Internet,Information Technology,Software & Services,Adj,Dec,50.3,,,,+13.9%,+15.7%,+18.4%
+ZG,Extended,Internet,Real Estate,Real Estate Management & Devel,Adj,Dec,31.26,,,,-54.2%,-14.0%,-56.9%
+RMV,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,548.0,,,,+5.5%,+6.7%,+0.5%
+YELP,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,20.05,,,,-34.0%,-10.9%,-31.0%
+ANGI,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,5.1,,,,-60.6%,+9.2%,-54.9%
+TREE,Extended,Internet,Financials,Financial Services,Adj,Dec,39.74,,,,-25.1%,+40.5%,-30.5%
+XYZ,Extended,Internet,Financials,Financial Services,Adj,Dec,77.68,,,,+19.3%,-8.5%,+19.5%
+CRTO,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,19.57,,,,-5.0%,+13.5%,-0.6%
+CARS,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,12.92,,,,+5.9%,+9.8%,+10.2%
+OCDO,Extended,Internet,Consumer Staples,Consumer Staples Distribution,Adj,Nov,304.4,,,,+29.0%,+26.1%,+66.4%
+VRSN,Extended,Internet,Information Technology,Software & Services,Adj,Dec,320.2,,,,+31.8%,+8.6%,+26.7%
+CDLX,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,1.15,,,,-90.0%,-71.3%,-90.7%
+DHER,Extended,Internet,Consumer Discretionary,Consumer Services,Adj,Dec,37.02,,,,+62.9%,-0.1%,+111.1%
+PTON,Extended,Internet,Consumer Discretionary,Consumer Durables & Apparel,Adj,Jun,5.61,,,,-8.9%,+5.8%,-16.5%
+LYFT,Extended,Internet,Industrials,Transportation,Adj,Dec,17.85,,,,-7.8%,+2.9%,-11.5%
+PRX,Extended,Internet,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Mar,31.325,,,,-40.3%,-17.0%,-41.3%
+AUTO,Extended,Internet,Communication Services,Media & Entertainment,Adj,Mar,546.8,,,,-6.8%,+2.0%,-14.9%
+DKNG,Extended,Internet,Consumer Discretionary,Consumer Services,Adj,Dec,17.83,,,,-48.3%,-26.4%,-44.6%
+FLUT,Extended,Internet,Consumer Discretionary,Consumer Services,Adj,Dec,71.43,,,,-66.8%,-24.8%,-64.3%
+WMG,Extended,Internet,Communication Services,Media & Entertainment,Adj,Sep,32.4,,,,+5.6%,+14.9%,+15.7%
+SCOR,Extended,Internet,Communication Services,Media & Entertainment,Adj,Dec,3.3,,,,-49.2%,-36.9%,-50.8%
+ASM,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,618.6,,,,+19.5%,-25.2%,+31.1%
+ARM,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Mar,171.55,,,,+56.9%,-32.8%,+29.4%
+MRVL,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Jan,140.54,,,,+65.4%,-41.8%,+60.2%
+AMD,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,424.54,,,,+98.2%,-10.9%,+98.2%
+INTC,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,57.4,,,,+55.6%,-37.7%,+55.9%
+TXN,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,281.85,,,,+62.5%,+5.7%,+70.5%
+ADI,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Oct,346.0,,,,+27.6%,-7.6%,+34.2%
+005930,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,179100.0,,,,+48.8%,-30.2%,+76.5%
+WDC,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jun,292.11,,,,+69.6%,-36.8%,+85.2%
+CLS,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Dec,203.24,,,,-31.2%,-36.0%,-38.8%
+QRVO,Extended,Technology,,,Adj,Mar,,,,,,,
+SWKS,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Sep,86.66,,,,+36.7%,+28.7%,+32.6%
+DELL,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Jan,316.96,,,,+151.8%,-32.9%,+137.9%
+SMCI,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jun,23.76,,,,-18.8%,-38.2%,-27.6%
+IBM,Extended,Technology,Information Technology,Software & Services,GAAP,Dec,248.08,,,,-16.2%,+3.9%,-18.2%
+XRX,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Dec,0.6949,,,,-70.7%,-76.6%,-73.9%
+HPE,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Oct,42.76,,,,+78.0%,-21.4%,+98.6%
+HPQ,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Oct,32.15,,,,+44.3%,+8.5%,+34.1%
+FLEX,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Mar,69.77,,,,+15.5%,-39.5%,+19.5%
+CDW,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Dec,179.1,,,,+31.5%,+20.2%,+24.0%
+SNX,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Nov,225.47,,,,+50.1%,-13.3%,+48.4%
+AVT,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jun,76.73,,,,+59.6%,-16.2%,+62.5%
+ARW,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Dec,175.03,,,,+58.9%,-16.2%,+62.2%
+BA,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,167.24,,,,-23.0%,-20.3%,-10.5%
+AIR,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,195.72,,,,-1.4%,-3.8%,-4.1%
+SAF,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,305.1,,,,+2.6%,-11.1%,+5.6%
+RTX,Extended,Aerospace / defense,Industrials,Capital Goods,GAAP,Dec,198.48,,,,+8.2%,-6.4%,+14.6%
+LMT,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,605.88,,,,+25.3%,+7.1%,+33.4%
+GD,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,363.36,,,,+7.9%,-4.4%,+6.9%
+NOC,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,561.47,,,,-1.5%,+3.0%,-1.0%
+MOG/A,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Sep,336.72,,,,+38.3%,-12.1%,+47.8%
+HEI,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Oct,342.89,,,,+6.0%,+1.7%,+8.8%
+RR/,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,1310.0,,,,+13.9%,-14.4%,+23.8%
+CRS,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Jun,264.14,,,,-16.1%,-46.2%,-17.2%
+HWM,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,217.41,,,,+6.0%,-18.8%,+6.2%
+WWD,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Sep,352.03,,,,+16.4%,+1.6%,+18.1%
+HXL,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,75.11,,,,+1.6%,-20.7%,-0.8%
+2588,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,79.0,,,,+8.5%,+6.0%,+11.5%
+FDS,Extended,Data / Information Svc,Financials,Financial Services,Adj,Aug,323.12,,,,+11.3%,+6.1%,+16.5%
+EXPN,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Mar,3089.0,,,,-8.1%,+1.4%,-7.1%
+EFX,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Dec,185.45,,,,-14.5%,-2.6%,-12.8%
+TRU,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Dec,79.3,,,,-7.5%,-6.3%,-6.6%
+ADP,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Jun,319.43,,,,+24.2%,+12.2%,+25.6%
+PAYX,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,May,118.13,,,,+5.3%,-6.6%,+6.0%
+PAYC,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Dec,245.55,,,,+54.1%,+3.6%,+52.7%
+MKTX,Extended,Data / Information Svc,Financials,Financial Services,Adj,Dec,165.49,,,,-8.7%,+1.9%,+0.8%
+VRSK,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Dec,203.76,,,,-8.9%,+6.7%,-9.0%
+EXPE,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,246.62,,,,-13.0%,-22.7%,-4.3%
+TRIP,Extended,Travel / tourism,Communication Services,Media & Entertainment,Adj,Dec,7.33,,,,-49.7%,-25.1%,-50.6%
+UHAL,Extended,Travel / tourism,Industrials,Transportation,Adj,Mar,54.2,,,,+7.5%,-20.8%,+3.7%
+MGM,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,35.29,,,,-3.3%,-17.9%,+1.5%
+WYNN,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,89.39,,,,-25.7%,-4.5%,-31.0%
+H,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,187.87,,,,+17.2%,+8.4%,+13.1%
+IHG,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,175.25,,,,+24.5%,+7.6%,+31.0%
+AMS,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,62.76,,,,-0.1%,+7.8%,-0.5%
+SABR,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,1.78,,,,+30.9%,-16.8%,+11.2%
+EFN,Extended,Travel / tourism,Industrials,Commercial & Professional Serv,Adj,Dec,20.32,,,,-43.6%,-22.4%,-45.1%
+CAR,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,144.54,,,,+12.6%,+3.6%,+7.9%
+HTZ,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,1.13,,,,-78.0%,-44.6%,-77.9%
+DAL,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,84.82,,,,+22.2%,+4.5%,+32.0%
+UAL,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,108.09,,,,-3.3%,-3.8%,+6.4%
+AAL,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,12.81,,,,-16.4%,-6.6%,-8.0%
+LHA,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,8.758,,,,+4.2%,+9.4%,+7.2%
+RYAAY,Extended,Travel / tourism,Industrials,Transportation,Adj,Mar,57.44,,,,-20.4%,+3.6%,-16.0%
+LUV,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,47.21,,,,+14.2%,+18.7%,+34.7%
+ULCC,Extended,Travel / tourism,Industrials,Transportation,Adj,Dec,8.16,,,,+73.2%,+38.1%,+83.8%
+MTN,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Jul,143.07,,,,+7.7%,-1.1%,+2.8%
+RCL,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,315.35,,,,+13.1%,+10.7%,+18.7%
+CCL,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Nov,28.15,,,,-7.8%,+12.8%,+10.7%
+PK,Extended,Travel / tourism,Real Estate,Equity Real Estate Investment,Adj,Dec,15.97,,,,+52.7%,+1.7%,+47.5%
+ORCL,Extended,Software,Information Technology,Software & Services,GAAP,May,107.13,,,,-45.0%,-29.5%,-47.7%
+INTU,Extended,Software,Information Technology,Software & Services,Adj,Jul,271.94,,,,-58.9%,-21.9%,-56.8%
+SAP,Extended,Software,Information Technology,Software & Services,GAAP,Dec,195.64,,,,-6.1%,+3.0%,-5.5%
+CRWD,Extended,Software,Information Technology,Software & Services,GAAP,Jan,217.2,,,,+85.3%,-4.7%,+73.2%
+PLTR,Extended,Software,Information Technology,Software & Services,GAAP,Dec,172.17,,,,-3.1%,-7.4%,+3.9%
+PANW,Extended,Software,Information Technology,Software & Services,GAAP,Jul,366.76,,,,+99.1%,-4.2%,+97.9%
+FTNT,Extended,Software,Information Technology,Software & Services,Adj,Dec,139.48,,,,+75.6%,-19.3%,+73.2%
+TEAM,Extended,Software,Information Technology,Software & Services,Adj,Jun,145.95,,,,-10.0%,-21.4%,-1.4%
+TYL,Extended,Software,Information Technology,Software & Services,Adj,Dec,422.47,,,,-6.9%,+14.2%,-9.3%
+BLKB,Extended,Software,Information Technology,Software & Services,Adj,Dec,54.2,,,,-14.4%,+11.6%,-4.7%
+TWLO,Extended,Software,Information Technology,Software & Services,Adj,Dec,185.61,,,,+30.5%,-23.1%,+46.1%
+DBX,Extended,Software,Information Technology,Software & Services,Adj,Dec,37.14,,,,+33.6%,+3.5%,+25.2%
+BOX,Extended,Software,Information Technology,Software & Services,Adj,Jan,46.78,,,,+56.4%,+34.7%,+57.6%
+ZM,Extended,Software,Information Technology,Software & Services,Adj,Jan,89.44,,,,+3.7%,-10.8%,+5.9%
+AXON,Extended,Software,Industrials,Capital Goods,Adj,Dec,363.48,,,,-36.0%,-40.5%,-31.8%
+UPLD,Extended,Software,Information Technology,Software & Services,Adj,Dec,1.64,,,,-88.5%,-64.6%,-90.9%
+SNOW,Extended,Software,Information Technology,Software & Services,Adj,Jan,276.29,,,,+26.0%,-16.0%,+11.1%
+BILL,Extended,Software,Information Technology,Software & Services,Adj,Jun,61.73,,,,+13.2%,+26.3%,+24.6%
+WIX,Extended,Software,Information Technology,Software & Services,Adj,Dec,65.25,,,,-37.2%,-23.9%,-31.9%
+DOCU,Extended,Software,Information Technology,Software & Services,Adj,Jan,80.71,,,,+18.0%,+26.5%,+17.2%
+DDOG,Extended,Software,Information Technology,Software & Services,Adj,Dec,165.75,,,,+21.9%,-31.8%,+4.6%
+MDB,Extended,Software,Information Technology,Software & Services,Adj,Jan,320.12,,,,-23.7%,-27.3%,-1.9%
+ESTC,Extended,Software,Information Technology,Software & Services,Adj,Apr,84.28,,,,+11.7%,+0.6%,+20.5%
+DT,Extended,Software,Information Technology,Software & Services,Adj,Mar,47.45,,,,+9.5%,-11.2%,+7.4%
+GTM,Extended,Software,Communication Services,Media & Entertainment,Adj,Dec,3.06,,,,-69.9%,-25.0%,-68.4%
+RAMP,Extended,Software,,,Adj,Mar,38.5,,,,+31.1%,+2.0%,+33.2%
+PAR,Extended,Software,Information Technology,Software & Services,Adj,Dec,24.31,,,,-33.0%,+26.4%,-28.7%
+FSLY,Extended,Software,Information Technology,Software & Services,Adj,Dec,16.53,,,,+62.4%,-32.9%,+39.1%
+ASAN,Extended,Software,Information Technology,Software & Services,Adj,Jan,9.98,,,,-27.2%,-1.9%,-20.0%
+APPN,Extended,Software,Information Technology,Software & Services,Adj,Dec,56.13,,,,+58.5%,+35.6%,+36.6%
+BL,Extended,Software,Information Technology,Software & Services,Adj,Dec,28.87,,,,-47.8%,-14.4%,-49.7%
+DSY,Extended,Software,Information Technology,Software & Services,Adj,Dec,22.65,,,,-5.0%,-1.8%,-6.2%
+WK,Extended,Software,Information Technology,Software & Services,Adj,Dec,69.71,,,,-19.2%,-10.2%,-24.4%
+AXP,Extended,Payments,Financials,Financial Services,GAAP,Dec,316.4,,,,-14.5%,-5.3%,-13.1%
+ADYEN,Extended,Payments,Financials,Financial Services,Adj,Dec,882.6,,,,-35.8%,-18.2%,-34.4%
+STNE,Extended,Payments,Financials,Financial Services,Adj,Dec,8.1,,,,-33.7%,-15.3%,-38.5%
+NU,Extended,Payments,Financials,Banks,Adj,Dec,12.91,,,,-22.9%,-13.2%,-25.2%
+FISV,Extended,Payments,Financials,Financial Services,Adj,Dec,61.49,,,,-8.5%,+16.9%,+1.1%
+FIS,Extended,Payments,Financials,Financial Services,Adj,Dec,28.21,,,,-57.6%,-30.4%,-56.9%
+GPN,Extended,Payments,Financials,Financial Services,Adj,Dec,97.04,,,,+25.4%,+4.6%,+29.4%
+TOST,Extended,Payments,Financials,Financial Services,Adj,Dec,34.67,,,,-2.4%,-1.4%,+3.4%
+FOUR,Extended,Payments,Financials,Financial Services,Adj,Dec,46.06,,,,-26.9%,+4.8%,-34.4%
+CPAY,Extended,Payments,Financials,Financial Services,Adj,Dec,458.3,,,,+52.3%,+13.5%,+56.2%
+SEIC,Extended,Payments,Financials,Financial Services,Adj,Dec,104.76,,,,+27.7%,-5.9%,+29.6%
+DBD,Extended,Payments,Information Technology,Technology Hardware & Equipmen,Adj,Dec,55.08,,,,-18.9%,-18.6%,-14.8%
+JKHY,Extended,Payments,Financials,Financial Services,Adj,Jun,182.035,,,,-0.2%,+7.3%,+4.7%
+WU,Extended,Payments,Financials,Financial Services,Adj,Dec,6.44,,,,-30.8%,-10.7%,-25.7%
+FCFS,Extended,Payments,Financials,Financial Services,Adj,Dec,179.47,,,,+12.6%,-19.9%,+13.2%
+EEFT,Extended,Payments,Financials,Financial Services,Adj,Dec,71.76,,,,-5.7%,+4.7%,-2.2%
+WEX,Extended,Payments,Financials,Financial Services,Adj,Dec,185.31,,,,+24.4%,-6.6%,+24.7%
+EQT,Extended,Financials and related,Energy,Energy,Adj,Dec,51.86,,,,-3.2%,-5.3%,-12.1%
+HLNE,Extended,Financials and related,Financials,Financial Services,Adj,Mar,87.4,,,,-34.9%,-18.2%,-28.6%
+STEP,Extended,Financials and related,Financials,Financial Services,Adj,Mar,49.46,,,,-22.0%,-1.5%,-20.0%
+TROW,Extended,Financials and related,Financials,Financial Services,Adj,Dec,106.57,,,,+4.1%,-5.2%,+4.4%
+SYF,Extended,Financials and related,Financials,Financial Services,Adj,Dec,69.77,,,,-16.4%,-12.7%,-9.3%
+BFH,Extended,Financials and related,Financials,Financial Services,Adj,Dec,94.17,,,,+27.2%,-12.8%,+39.6%
+ICE,Extended,Financials and related,Financials,Financial Services,Adj,Dec,178.49,,,,+10.2%,+10.7%,+14.2%
+CME,Extended,Financials and related,Financials,Financial Services,Adj,Dec,313.1,,,,+16.9%,+11.4%,+13.7%
+SLM,Extended,Financials and related,Financials,Financial Services,Adj,Dec,17.3,,,,-36.1%,-35.4%,-40.4%
+CBOE,Extended,Financials and related,Financials,Financial Services,Adj,Dec,351.12,,,,+39.9%,+11.8%,+36.0%
+NDAQ,Extended,Financials and related,Financials,Financial Services,Adj,Dec,109.14,,,,+12.4%,+9.9%,+21.3%
+NAVI,Extended,Financials and related,Financials,Financial Services,Adj,Dec,6.755,,,,-48.0%,-27.4%,-45.9%
+FG,Extended,Financials and related,Financials,Insurance,Adj,Dec,23.25,,,,-24.6%,-1.4%,-28.3%
+BEN,Extended,Financials and related,Financials,Financial Services,Adj,Sep,34.18,,,,+43.1%,-1.8%,+51.8%
+ALLY,Extended,Financials and related,Financials,Financial Services,Adj,Dec,38.75,,,,-14.4%,-9.3%,-5.8%
+RM,Extended,Financials and related,Financials,Financial Services,Adj,Dec,33.18,,,,-14.4%,+1.5%,-15.2%
+OMF,Extended,Financials and related,Financials,Financial Services,Adj,Dec,58.38,,,,-13.6%,-8.6%,-5.7%
+OPRT,Extended,Financials and related,Financials,Financial Services,Adj,Dec,11.11,,,,+110.0%,+48.5%,+118.3%
+ENVA,Extended,Financials and related,Financials,Financial Services,Adj,Dec,170.78,,,,+8.6%,-28.0%,+30.7%
+ECPG,Extended,Financials and related,Financials,Financial Services,Adj,Dec,103.69,,,,+90.8%,+1.7%,+102.8%
+VMRK,Extended,Financials and related,Real Estate,Equity Real Estate Investment,Adj,Dec,65.56,,,,+4.0%,+0.1%,+6.5%
+MCD,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,282.62,,,,-7.5%,+8.7%,-9.5%
+YUM,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,166.97,,,,+10.4%,+10.8%,+8.6%
+WEN,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,8.75,,,,+5.0%,+12.0%,+2.6%
+YUMC,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,52.72,,,,+10.4%,+17.4%,+9.2%
+SBUX,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Sep,108.8,,,,+29.2%,+1.4%,+25.5%
+WING,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,156.75,,,,-34.3%,+42.6%,-39.5%
+CAVA,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,55.73,,,,-5.0%,-16.8%,+12.2%
+BROS,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,36.29,,,,-40.7%,-28.4%,-37.7%
+SHAK,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,78.23,,,,-3.6%,+10.9%,-11.6%
+ARCO,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,7.1,,,,-3.3%,-10.6%,-2.9%
+EAT,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,8.26,,,,-38.4%,-23.4%,-41.6%
+DMP,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Jun,24.97,,,,+18.9%,+24.3%,+16.8%
+DOM,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,217.0,,,,+25.1%,+3.0%,+23.2%
+LW,Extended,Food / Restaurants,Consumer Staples,"Food, Beverage & Tobacco",Adj,May,52.4,,,,+25.1%,-4.4%,-12.1%
+SYY,Extended,Food / Restaurants,Consumer Staples,Consumer Staples Distribution,Adj,Jun,83.31,,,,+13.1%,+1.0%,+9.8%
+USFD,Extended,Food / Restaurants,Consumer Staples,Consumer Staples Distribution,Adj,Dec,112.52,,,,+49.4%,+4.4%,+43.0%
+PZZA,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,20.89,,,,-45.7%,-10.1%,-50.1%
+CASY,Extended,Food / Restaurants,Consumer Staples,Consumer Staples Distribution,Adj,Apr,715.02,,,,+29.4%,-6.3%,+25.2%
+ACI,Extended,Food / Restaurants,Consumer Staples,Consumer Staples Distribution,Adj,Feb,12.9,,,,-24.9%,+5.5%,-28.9%
+DIN,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,36.64,,,,+14.0%,+9.9%,+17.1%
+KR,Extended,Food / Restaurants,Consumer Staples,Consumer Staples Distribution,Adj,Jan,69.36,,,,+11.0%,+21.8%,+3.5%
+MRSH,Extended,Insurance Brokers / Consultants,Financials,Insurance,Adj,Dec,218.04,,,,+17.5%,+14.8%,+19.3%
+WTW,Extended,Insurance Brokers / Consultants,Financials,Insurance,Adj,Dec,359.85,,,,+9.5%,+6.0%,+12.0%
+AJG,Extended,Insurance Brokers / Consultants,Financials,Insurance,Adj,Dec,292.5,,,,+13.0%,+12.4%,+17.7%
+BRO,Extended,Insurance Brokers / Consultants,Financials,Insurance,Adj,Dec,78.38,,,,-1.7%,+9.8%,-2.6%
+ACN,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,Adj,Aug,241.84,,,,-9.9%,+29.1%,-2.4%
+CTSH,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,Adj,Dec,63.42,,,,-23.6%,-0.5%,-17.7%
+CNDT,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,0.9731,,,,-49.3%,-44.1%,-49.3%
+TCS,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,GAAP,Mar,2572.5,,,,-18.6%,+9.8%,-16.8%
+DXC,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,Adj,Mar,15.23,,,,+4.0%,+38.5%,+16.2%
+RHI,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,37.83,,,,+39.3%,-15.9%,+38.7%
+MAN,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,47.52,,,,+59.8%,-23.6%,+66.9%
+FCN,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,212.24,,,,+24.2%,+39.6%,+29.5%
+JLL,Extended,Insurance Brokers / Consultants,Real Estate,Real Estate Management & Devel,Adj,Dec,376.23,,,,+11.8%,-0.7%,+14.0%
+G,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,45.06,,,,-3.7%,+20.1%,+1.9%
+CBRE,Extended,Insurance Brokers / Consultants,Real Estate,Real Estate Management & Devel,Adj,Dec,139.8,,,,-13.1%,-5.0%,-13.8%
+NSP,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,49.68,,,,+28.3%,-4.1%,+40.1%
+BAC,Extended,Banks,Financials,Banks,GAAP,Dec,49.07,,,,-10.8%,-19.8%,-7.4%
+WFC,Extended,Banks,Financials,Banks,GAAP,Dec,82.28,,,,-11.7%,-3.2%,-3.8%
+USB,Extended,Banks,Financials,Banks,Adj,Dec,59.29,,,,+11.1%,-5.0%,+21.1%
+PNC,Extended,Banks,Financials,Banks,Adj,Dec,222.7,,,,+6.7%,-8.5%,+16.1%
+GS,Extended,Banks,Financials,Financial Services,GAAP,Dec,812.87,,,,-7.5%,-21.9%,-0.4%
+MS,Extended,Banks,Financials,Financial Services,GAAP,Dec,170.88,,,,-3.7%,-20.5%,+1.8%
+C,Extended,Banks,Financials,Banks,Adj,Dec,115.59,,,,-0.9%,-12.9%,+12.8%
+TFC,Extended,Banks,Financials,Banks,Adj,Dec,48.5,,,,-1.4%,-3.6%,+4.9%
+MTB,Extended,Banks,Financials,Banks,Adj,Dec,216.87,,,,+7.6%,-9.1%,+14.0%
+STT,Extended,Banks,Financials,Financial Services,Adj,Dec,164.69,,,,+27.7%,-14.8%,+40.0%
+CB,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,381.02,,,,+22.1%,+12.6%,+27.9%
+CCC,Extended,Insurance and reinsurance,Information Technology,Software & Services,Adj,Dec,7.74,,,,-2.6%,+1.8%,+5.7%
+ALL,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,272.51,,,,+30.9%,+5.8%,+27.4%
+TRV,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,407.29,,,,+40.4%,+10.3%,+38.3%
+AIG,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,82.55,,,,-3.5%,+7.7%,+8.6%
+ACGL,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,110.33,,,,+15.0%,+11.7%,+16.9%
+HIG,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,139.58,,,,+1.3%,+1.3%,+1.6%
+WRB,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,79.31,,,,+14.0%,+16.1%,+4.4%
+MKL,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,1986.53,,,,-7.6%,+10.0%,-4.6%
+MET,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,101.07,,,,+28.0%,+5.0%,+32.4%
+PRU,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,122.07,,,,+8.1%,+1.4%,+13.1%
+LNC,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,41.57,,,,-6.6%,-4.5%,+0.5%
+PRI,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,295.38,,,,+14.3%,+1.4%,+14.4%
+AFL,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,127.44,,,,+15.6%,+9.3%,+15.3%
+DIS,Extended,Media content,Communication Services,Media & Entertainment,GAAP,Sep,127.24,,,,+11.8%,+19.1%,+23.0%
+FOXA,Extended,Media content,Communication Services,Media & Entertainment,Adj,Jun,65.62,,,,-10.2%,-2.4%,+0.9%
+AMCX,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,9.23,,,,-3.0%,-25.3%,+5.6%
+TTWO,Extended,Media content,Communication Services,Media & Entertainment,Adj,Mar,230.22,,,,-10.1%,-1.2%,-5.5%
+RBLX,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,57.38,,,,-29.2%,+50.4%,-38.1%
+SBGI,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,15.76,,,,+3.0%,+12.4%,-0.3%
+NYT,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,71.47,,,,+3.0%,+4.9%,+9.9%
+NXST,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,211.67,,,,+4.2%,+17.7%,+10.8%
+FWONA,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,103.54,,,,+15.8%,+10.0%,+19.0%
+FWONK,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,107.64,,,,+9.3%,+5.4%,+12.5%
+LYV,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,182.39,,,,+28.0%,+1.0%,+39.2%
+SIRI,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,33.01,,,,+65.1%,+15.8%,+57.9%
+LBTYA,Extended,Media content,Communication Services,Telecommunication Services,Adj,Dec,10.57,,,,-5.1%,+0.3%,-6.5%
+BATRK,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,54.99,,,,+39.4%,+8.2%,+39.8%
+LAMR,Extended,Media content,Real Estate,Equity Real Estate Investment,Adj,Dec,156.71,,,,+23.8%,+4.1%,+18.6%
+OUT,Extended,Media content,Real Estate,Equity Real Estate Investment,Adj,Dec,32.32,,,,+34.1%,+7.5%,+39.8%
+TV,Extended,Media content,Communication Services,Telecommunication Services,Adj,Dec,2.07,,,,-28.9%,-24.7%,-23.6%
+LUMN,Extended,Media content,Communication Services,Telecommunication Services,Adj,Dec,3.79,,,,-51.2%,-38.3%,-53.2%
+WPP,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,411.7,,,,+22.0%,+7.1%,+37.6%
+BCE,Extended,Media content,Communication Services,Telecommunication Services,Adj,Dec,31.16,,,,-4.8%,-4.0%,-4.9%
+OMC,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,92.23,,,,+14.2%,+4.9%,+29.0%
+AMT,Extended,Telco infrastructure,Real Estate,Equity Real Estate Investment,Adj,Dec,184.93,,,,+5.3%,+6.2%,+2.0%
+SBAC,Extended,Telco infrastructure,Real Estate,Equity Real Estate Investment,Adj,Dec,177.63,,,,-8.2%,-5.0%,-8.8%
+CCI,Extended,Telco infrastructure,Real Estate,Equity Real Estate Investment,Adj,Dec,84.2,,,,-5.3%,+12.2%,-7.0%
+EQIX,Extended,Telco infrastructure,Real Estate,Equity Real Estate Investment,Adj,Dec,984.87,,,,+28.5%,-8.5%,+31.2%
+ERICB,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,106.9,,,,+18.0%,+11.1%,+16.9%
+GDS,Extended,Telco infrastructure,Information Technology,Software & Services,Adj,Dec,13.49,,,,-61.3%,-59.7%,-60.4%
+NOK,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Dec,7.58,,,,+17.2%,-28.4%,+24.7%
+BDC,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Dec,103.16,,,,-11.5%,-14.0%,-9.3%
+HLIT,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Dec,10.13,,,,+2.4%,-17.5%,+6.2%
+VISN,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Dec,4.08,,,,+11.3%,-15.4%,+3.3%
+ANET,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,174.73,,,,+33.4%,-13.1%,+36.9%
+VRT,Extended,Telco infrastructure,Industrials,Capital Goods,Adj,Dec,178.71,,,,+10.3%,-33.6%,+3.9%
+MTZ,Extended,Telco infrastructure,Industrials,Capital Goods,Adj,Dec,157.65,,,,-27.5%,-37.2%,-25.1%
+DY,Extended,Telco infrastructure,Industrials,Capital Goods,Adj,Jan,180.42,,,,-46.6%,-41.4%,-49.2%
+GLW,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Dec,105.08,,,,+20.0%,-31.2%,+25.7%
+APH,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Dec,75.14,,,,+11.2%,-6.9%,+8.3%
+UI,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Jun,658.35,,,,+19.0%,+11.0%,+14.5%
+CALX,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Dec,34.13,,,,-35.5%,-9.4%,-38.8%
+PRY,Extended,Telco infrastructure,Industrials,Capital Goods,Adj,Dec,101.15,,,,+17.1%,-18.2%,+18.4%
+NTCT,Extended,Telco infrastructure,Information Technology,Technology Hardware & Equipmen,Adj,Mar,33.3,,,,+23.1%,-15.6%,+24.6%
+DOX,Extended,Telco infrastructure,Information Technology,Software & Services,Adj,Sep,43.62,,,,-45.8%,-30.4%,-42.6%
+MCK,Extended,Drug distributors / PBMs,Health Care,Health Care Equipment & Servic,Adj,Mar,1075.66,,,,+31.1%,+20.8%,+21.7%
+CAH,Extended,Drug distributors / PBMs,Health Care,Health Care Equipment & Servic,Adj,Jun,282.86,,,,+37.6%,+20.3%,+32.7%
+COR,Extended,Drug distributors / PBMs,Health Care,Health Care Equipment & Servic,Adj,Sep,354.34,,,,+4.9%,+10.3%,-3.9%
+AZO,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Aug,3399.21,,,,+0.2%,+15.9%,-14.3%
+AAP,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,45.9,,,,+16.8%,+5.1%,-10.9%
+ORLY,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,96.28,,,,+5.6%,+9.6%,-5.2%
+KMX,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Feb,52.43,,,,+35.7%,-16.3%,+37.3%
+MNRO,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Mar,7.94,,,,-60.4%,-35.2%,-58.1%
+AN,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,186.73,,,,-9.6%,-6.0%,-11.3%
+GPI,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,265.86,,,,-32.4%,+1.5%,-34.0%
+SAH,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,59.97,,,,-3.1%,-24.4%,-4.6%
+CPRT,Extended,Autos,Industrials,Commercial & Professional Serv,Adj,Jul,33.2,,,,-15.2%,+1.3%,-14.3%
+LKQ,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,19.86,,,,-34.2%,-21.7%,-32.9%
+WAB,Extended,Auto / Truck Supply Chain,Industrials,Capital Goods,Adj,Dec,296.15,,,,+38.7%,-0.4%,+42.6%
+ALSN,Extended,Auto / Truck Supply Chain,Industrials,Capital Goods,Adj,Dec,125.6,,,,+28.3%,-2.8%,+40.4%
+GNTX,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,19.87,,,,-14.6%,-13.8%,-12.6%
+TEL,Extended,Auto / Truck Supply Chain,Information Technology,Technology Hardware & Equipmen,Adj,Sep,217.82,,,,-4.3%,+7.3%,-3.1%
+GT,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,3.47,,,,-60.4%,-43.6%,-58.9%
+TEN,Extended,Auto / Truck Supply Chain,Energy,Energy,Adj,Dec,46.34,,,,+106.7%,+10.1%,+91.5%
+LEA,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,104.61,,,,-8.7%,-15.3%,-2.9%
+ADNT,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Sep,15.31,,,,-20.1%,-18.7%,-21.9%
+JCI,Extended,Auto / Truck Supply Chain,Industrials,Capital Goods,Adj,Sep,137.16,,,,+14.5%,-3.6%,+17.9%
+LNR,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,89.29,,,,+7.6%,-9.2%,+12.3%
+CON,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,70.7,,,,+4.0%,+2.3%,+8.8%
+PCAR,Extended,Auto / Truck Supply Chain,Industrials,Capital Goods,Adj,Dec,109.97,,,,+0.4%,-13.1%,+6.1%
+HOG,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,35.05,,,,+71.1%,+25.9%,+43.6%
+GM,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,85.2,,,,+4.8%,-1.1%,+17.0%
+BC,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,74.96,,,,+1.0%,-3.4%,+12.6%
+F,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,12.33,,,,-6.0%,-11.6%,-6.5%
+STLA,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,3.89,,,,-64.3%,-26.3%,-62.3%
+EXO,Extended,Auto / Truck Supply Chain,Financials,Financial Services,Adj,Dec,74.6,,,,+3.0%,+4.0%,+2.7%
+VOW,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,67.9,,,,-35.4%,-10.8%,-31.0%
+BMW,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,58.66,,,,-37.0%,-2.1%,-33.3%
+005380,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,GAAP,Dec,269000.0,,,,-9.4%,-32.5%,+3.1%
+ECL,Extended,Recurring services,Materials,Materials,Adj,Dec,311.67,,,,+18.7%,+9.0%,+13.3%
+CLH,Extended,Recurring services,Industrials,Commercial & Professional Serv,Adj,Dec,295.42,,,,+26.0%,-5.3%,+30.1%
+PSA,Extended,Recurring services,Real Estate,Equity Real Estate Investment,Adj,Dec,338.2,,,,+30.3%,+8.7%,+23.3%
+EXR,Extended,Recurring services,Real Estate,Equity Real Estate Investment,Adj,Dec,161.78,,,,+24.2%,+13.3%,+21.4%
+SCI,Extended,Recurring services,Consumer Discretionary,Consumer Services,Adj,Dec,73.84,,,,-5.3%,-11.5%,-6.6%
+ADT,Extended,Recurring services,Consumer Discretionary,Consumer Services,Adj,Dec,9.95,,,,+23.3%,+33.4%,+21.9%
+IRM,Extended,Recurring services,Real Estate,Equity Real Estate Investment,Adj,Dec,104.36,,,,+25.8%,-14.9%,+21.0%
+SECUB,Extended,Recurring services,Industrials,Commercial & Professional Serv,Adj,Dec,163.2,,,,+10.9%,+7.7%,+14.0%
+CTAS,Extended,Recurring services,Industrials,Commercial & Professional Serv,Adj,May,228.58,,,,+21.5%,+12.0%,+23.8%
+ROL,Extended,Recurring services,Industrials,Commercial & Professional Serv,Adj,Dec,38.37,,,,-36.1%,+6.8%,-37.6%
+TRUP,Extended,Recurring services,Financials,Insurance,Adj,Dec,38.77,,,,+3.7%,+30.8%,+10.5%
+WAT,Extended,Instruments,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,460.88,,,,+21.3%,+9.4%,+13.2%
+QGEN,Extended,Instruments,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,49.31,,,,+9.5%,+12.7%,+2.3%
+BRKR,Extended,Instruments,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,57.28,,,,+21.6%,-3.3%,+16.8%
+MTD,Extended,Instruments,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,1680.49,,,,+20.5%,+19.4%,+13.0%
+KEYS,Extended,Instruments,Information Technology,Technology Hardware & Equipmen,Adj,Oct,278.74,,,,+37.2%,-14.4%,+42.1%
+A,Extended,Instruments,Health Care,"Pharmaceuticals, Biotechnology",Adj,Oct,180.05,,,,+32.3%,+14.2%,+16.6%
+ILMN,Extended,Instruments,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,205.74,,,,+56.9%,-9.6%,+58.5%
+ABBV,Extended,Instruments,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,291.88,,,,+27.7%,+13.1%,+28.2%
+TGT,Extended,Retailers,Consumer Staples,Consumer Staples Distribution,Adj,Jan,171.97,,,,+75.9%,+3.6%,+91.5%
+BJ,Extended,Retailers,Consumer Staples,Consumer Staples Distribution,Adj,Jan,100.51,,,,+11.6%,+11.1%,+10.7%
+KSS,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,27.77,,,,+36.1%,+53.0%,+15.2%
+TJX,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,143.77,,,,-6.4%,+7.1%,-6.1%
+SIG,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,106.08,,,,+28.0%,+29.6%,+2.5%
+ROST,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,224.21,,,,+24.5%,-2.5%,+26.2%
+M,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,24.42,,,,+10.7%,+8.5%,+8.9%
+DKS,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,164.41,,,,-17.0%,+24.8%,-20.7%
+ZAL,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,29.83,,,,+17.7%,+24.3%,+29.0%
+CHWY,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,20.37,,,,-38.4%,-10.7%,-40.5%
+SFIX,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jul,2.62,,,,-50.1%,-15.2%,-38.1%
+LEVI,Extended,Retailers,Consumer Discretionary,Consumer Durables & Apparel,Adj,Nov,24.69,,,,+19.0%,+17.3%,+13.2%
+DG,Extended,Retailers,Consumer Staples,Consumer Staples Distribution,Adj,Jan,138.84,,,,+4.6%,+10.3%,+27.6%
+DLTR,Extended,Retailers,Consumer Staples,Consumer Staples Distribution,Adj,Jan,148.53,,,,+20.7%,+17.0%,+35.3%
+FIVE,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,215.14,,,,+14.2%,-12.9%,+28.9%
+BURL,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,253.1,,,,-12.4%,-12.7%,-2.9%
+BBY,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,104.18,,,,+55.7%,+24.7%,+28.6%
+HD,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,GAAP,Jan,362.15,,,,+5.2%,+10.2%,+1.9%
+LOW,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,236.46,,,,-1.9%,+14.4%,-2.1%
+SBH,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Sep,18.33,,,,+28.5%,+11.6%,+11.6%
+ULTA,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,642.5,,,,+6.2%,+19.0%,+20.1%
+TPR,Extended,Luxury / fashion,Consumer Discretionary,Consumer Durables & Apparel,Adj,Jun,128.02,,,,+0.2%,+3.9%,+15.6%
+CPRI,Extended,Luxury / fashion,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,18.4,,,,-24.6%,+39.6%,-28.2%
+FOSL,Extended,Luxury / fashion,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,8.61,,,,+129.0%,+60.0%,+182.3%
+RMS,Extended,Luxury / fashion,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,1283.5,,,,-39.5%,-17.9%,-39.3%
+UHR,Extended,Luxury / fashion,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,212.0,,,,+26.0%,+14.1%,+28.8%
+KER,Extended,Luxury / fashion,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,178.9,,,,-40.3%,-28.6%,-39.4%
+CFR,Extended,Luxury / fashion,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,174.65,,,,+2.1%,-8.0%,+3.3%
+DECK,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,86.94,,,,-16.1%,+0.7%,-0.3%
+PVH,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Jan,98.75,,,,+47.3%,+29.7%,+17.3%
+VFC,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,22.25,,,,+23.1%,+63.1%,+28.8%
+KTB,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,83.68,,,,+37.0%,+9.4%,+12.7%
+ONON,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,31.79,,,,-31.6%,+9.8%,-26.4%
+GIL,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,36.28,,,,-41.9%,-31.8%,-36.7%
+CRI,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,36.91,,,,+13.8%,+10.7%,+14.3%
+LULU,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Jan,108.01,,,,-48.0%,-6.1%,-40.6%
+LB,Extended,Apparel,Real Estate,Real Estate Management & Devel,Adj,Dec,77.0,,,,+57.2%,-13.7%,+35.5%
+RL,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,399.88,,,,+13.1%,+13.6%,+7.7%
+NKE,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,May,37.32,,,,-41.4%,-2.9%,-42.0%
+AS,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,31.26,,,,-16.3%,+2.4%,-14.7%
+GOOS,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,8.04,,,,-37.9%,-0.7%,-41.0%
+GAP,Extended,Apparel,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,23.68,,,,-7.5%,+13.9%,-14.0%
+CROX,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,162.02,,,,+89.5%,+33.1%,+89.6%
+SN,Extended,Apparel,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,236.98,,,,+111.8%,+22.9%,+146.4%
+ANF,Extended,Apparel,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,184.43,,,,+46.5%,+26.5%,+93.9%
+AEO,Extended,Apparel,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,22.65,,,,-14.1%,+35.7%,+11.8%
+URBN,Extended,Apparel,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,79.54,,,,+5.7%,+1.0%,+2.6%
+BALL,Extended,Packaging,Materials,Materials,Adj,Dec,67.05,,,,+26.6%,+5.8%,+35.1%
+CCK,Extended,Packaging,Materials,Materials,Adj,Dec,125.27,,,,+21.7%,+6.8%,+29.2%
+SLGN,Extended,Packaging,Materials,Materials,Adj,Dec,42.63,,,,+5.6%,+1.9%,+7.8%
+OI,Extended,Packaging,Materials,Materials,Adj,Dec,4.97,,,,-66.3%,-31.1%,-63.0%
+AA,Extended,Packaging,Materials,Materials,Adj,Dec,36.28,,,,-31.7%,-29.1%,-12.7%
+PKG,Extended,Packaging,Materials,Materials,Adj,Dec,251.23,,,,+21.8%,+3.1%,+23.5%
+GPK,Extended,Packaging,Materials,Materials,Adj,Dec,11.9,,,,-21.0%,+5.0%,-26.2%
+IP,Extended,Packaging,Materials,Materials,Adj,Dec,34.29,,,,-12.9%,-14.0%,-12.9%
+MHK,Extended,Housing,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,154.25,,,,+41.1%,+18.8%,+33.5%
+JELD,Extended,Housing,Industrials,Capital Goods,Adj,Dec,0.9371,,,,-61.9%,-57.0%,-65.0%
+MAS,Extended,Housing,Industrials,Capital Goods,Adj,Dec,87.23,,,,+37.5%,+19.8%,+35.4%
+FBIN,Extended,Housing,Industrials,Capital Goods,Adj,Dec,49.95,,,,-0.1%,+10.2%,-3.0%
+TOL,Extended,Housing,Consumer Discretionary,Consumer Durables & Apparel,Adj,Oct,154.56,,,,+14.3%,+6.5%,+10.0%
+KBH,Extended,Housing,Consumer Discretionary,Consumer Durables & Apparel,Adj,Nov,50.29,,,,-10.8%,-8.1%,-22.4%
+LEN,Extended,Housing,Consumer Discretionary,Consumer Durables & Apparel,Adj,Nov,86.09,,,,-16.3%,+1.2%,-34.4%
+LGIH,Extended,Housing,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,44.02,,,,+2.5%,-22.8%,-16.4%
+WMS,Extended,Housing,Industrials,Capital Goods,Adj,Mar,121.1,,,,-16.4%,-12.8%,-21.1%
+POOL,Extended,Housing,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,218.2,,,,-4.6%,+17.3%,-10.7%
+ALLE,Extended,Housing,Industrials,Capital Goods,Adj,Dec,191.77,,,,+20.4%,+20.1%,+15.8%
+FDX,Extended,Transportation,Industrials,Transportation,Adj,May,311.6,,,,+34.0%,-6.0%,+40.3%
+UPS,Extended,Transportation,Industrials,Transportation,Adj,Dec,112.63,,,,+13.5%,+6.6%,+17.7%
+XPO,Extended,Transportation,Industrials,Transportation,Adj,Dec,180.44,,,,+32.8%,-5.8%,+27.3%
+EXPD,Extended,Transportation,Industrials,Transportation,Adj,Dec,199.46,,,,+33.9%,+4.6%,+35.4%
+CHRW,Extended,Transportation,Industrials,Transportation,Adj,Dec,146.98,,,,-8.6%,-2.8%,-7.9%
+KNX,Extended,Transportation,Industrials,Transportation,Adj,Dec,62.77,,,,+20.1%,-8.9%,+37.1%
+JBHT,Extended,Transportation,Industrials,Transportation,Adj,Dec,231.57,,,,+19.2%,-12.1%,+33.5%
+WERN,Extended,Transportation,Industrials,Transportation,Adj,Dec,26.77,,,,-10.8%,-30.5%,+4.8%
+NOVOB,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,280.6,,,,-13.7%,-5.0%,-9.7%
+BIIB,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,264.2,,,,+50.1%,+19.3%,+45.2%
+REGN,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,992.14,,,,+28.5%,+22.8%,+26.5%
+VRTX,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,534.57,,,,+17.9%,-2.4%,+23.7%
+MRK,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,141.32,,,,+34.3%,-5.5%,+35.1%
+JNJ,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,275.51,,,,+33.1%,+3.7%,+32.7%
+ABT,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,108.07,,,,-13.7%,-3.2%,-15.9%
+PFE,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,28.52,,,,+14.5%,+1.8%,+10.9%
+GSK,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,50.95,,,,+3.9%,+1.4%,+6.1%
+BHC,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,8.67,,,,+24.7%,+37.6%,+38.7%
+TEVA,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,39.94,,,,+39.6%,+7.9%,+53.6%
+BMY,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,61.12,,,,+13.3%,-8.7%,+24.1%
+ALGN,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,165.97,,,,+6.3%,+4.5%,+12.7%
+ZBH,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,110.43,,,,+22.8%,+11.0%,+13.2%
+XRAY,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,9.86,,,,-13.7%,-10.7%,-12.7%
+SYK,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,334.27,,,,-4.9%,+3.8%,-10.2%
+GILD,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,177.0,,,,+44.2%,+18.9%,+38.8%
+GRF,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,11.55,,,,+7.9%,+14.9%,+9.1%
+CSL,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Jun,206.88,,,,+19.8%,+20.1%,+11.0%
+PRGO,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,16.32,,,,+17.2%,+13.6%,+21.6%
+DXCM,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,85.15,,,,+28.3%,-4.6%,+36.2%
+PODD,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,138.9,,,,-51.1%,-3.1%,-57.5%
+UTHR,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,597.72,,,,+22.7%,+13.2%,+22.4%
+MDT,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Apr,95.41,,,,-0.7%,+6.0%,-9.2%
+COO,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Oct,62.28,,,,-24.0%,-12.2%,-20.1%
+ELAN,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,26.13,,,,+15.5%,+6.7%,+12.1%
+XOM,Extended,Energy,Energy,Energy,GAAP,Dec,160.18,,,,+33.1%,+2.4%,+39.6%
+CVX,Extended,Energy,Energy,Energy,GAAP,Dec,212.45,,,,+39.4%,+6.3%,+42.1%
+PSX,Extended,Energy,Energy,Energy,Adj,Dec,242.12,,,,+87.6%,+1.0%,+79.4%
+VLO,Extended,Energy,Energy,Energy,Adj,Dec,329.39,,,,+102.3%,-5.0%,+88.8%
+MPC,Extended,Energy,Energy,Energy,Adj,Dec,359.8,,,,+121.2%,-1.0%,+87.6%
+KMI,Extended,Energy,Energy,Energy,Adj,Dec,32.07,,,,+16.7%,+1.7%,+19.0%
+HAL,Extended,Energy,Energy,Energy,Adj,Dec,32.39,,,,+14.6%,-8.7%,+25.6%
+LNG,Extended,Energy,Energy,Energy,Adj,Dec,305.04,,,,+56.9%,+8.6%,+48.2%
+OII,Extended,Energy,Energy,Energy,Adj,Dec,33.87,,,,+40.9%,-33.9%,+38.5%
+NOV,Extended,Energy,Energy,Energy,Adj,Dec,17.47,,,,+12.3%,-15.8%,+16.3%
+AR,Extended,Energy,Energy,Energy,Adj,Dec,37.41,,,,+8.6%,-2.9%,+6.5%
+SLB,Extended,Energy,Energy,Energy,Adj,Dec,49.62,,,,+29.3%,-9.8%,+39.1%
+CLB,Extended,Energy,Energy,Energy,Adj,Dec,8.43,,,,-47.4%,-31.4%,-43.6%
+KO,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",GAAP,Dec,97.4,,,,+39.3%,+9.4%,+33.6%
+PEP,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,144.6,,,,+0.8%,+3.5%,-2.3%
+ABI,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,72.06,,,,+31.3%,+7.1%,+34.1%
+TAP,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,40.4,,,,-13.5%,-3.0%,-13.3%
+STZ,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Feb,140.98,,,,+2.2%,+7.3%,+4.5%
+MNST,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,42.59,,,,+11.1%,-8.8%,+13.5%
+OR,Extended,Cons. staples,Consumer Staples,Household & Personal Products,GAAP,Dec,443.8,,,,+21.1%,+15.3%,+19.1%
+EL,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Jun,112.02,,,,+7.0%,+5.5%,+19.6%
+NESN,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",GAAP,Dec,87.34,,,,+10.9%,+11.2%,+9.3%
+PG,Extended,Cons. staples,Consumer Staples,Household & Personal Products,GAAP,Jun,172.86,,,,+20.6%,+20.8%,+16.6%
+UNA,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Dec,60.56,,,,+8.7%,+9.1%,+9.1%
+MDLZ,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,67.77,,,,+25.9%,+8.6%,+18.5%
+MKC,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Nov,49.66,,,,-27.1%,-8.9%,-26.2%
+GIS,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,May,35.85,,,,-22.9%,-11.4%,-24.0%
+CPB,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Jul,24.17,,,,-13.3%,+3.8%,-20.1%
+HSY,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,182.77,,,,+0.4%,+0.8%,-2.9%
+ENR,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Sep,28.91,,,,+45.3%,+30.8%,+59.7%
+NWL,Extended,Cons. staples,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,6.08,,,,+63.4%,+3.4%,+70.3%
+HRL,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Oct,22.72,,,,-4.1%,+6.8%,-2.2%
+HLF,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Dec,17.77,,,,+37.9%,+43.9%,+33.2%
+IFF,Extended,Cons. staples,Materials,Materials,Adj,Dec,85.22,,,,+26.5%,-1.9%,+22.1%
+KHC,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,26.49,,,,+9.2%,+5.4%,+3.5%
+BATS,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,4599.0,,,,+9.1%,+10.8%,+6.0%
+POST,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Sep,85.33,,,,-13.9%,+4.7%,-17.0%
+DGE,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Jun,1937.0,,,,+20.8%,+13.8%,+11.2%
+SGI,Extended,Bedding / furniture / household goods,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,64.85,,,,-27.4%,+3.8%,-28.5%
+WSM,Extended,Bedding / furniture / household goods,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,212.86,,,,+19.2%,-10.7%,+17.5%
+RH,Extended,Bedding / furniture / household goods,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Jan,111.1,,,,-38.0%,-23.3%,-30.3%
+WHR,Extended,Bedding / furniture / household goods,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,26.71,,,,-63.0%,-32.8%,-66.1%
+HVT,Extended,Bedding / furniture / household goods,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,24.59,,,,+5.3%,-10.2%,+1.8%
+CULP,Extended,Bedding / furniture / household goods,Consumer Discretionary,Consumer Durables & Apparel,Adj,Apr,3.25,,,,-8.7%,-5.1%,-20.5%
+AWI,Extended,Bedding / furniture / household goods,Industrials,Capital Goods,Adj,Dec,185.68,,,,-2.8%,+5.8%,-2.7%
+REZI,Extended,Bedding / furniture / household goods,Industrials,Capital Goods,Adj,Dec,22.77,,,,-6.8%,+14.0%,-0.9%
+INVH,Extended,Bedding / furniture / household goods,Real Estate,Equity Real Estate Investment,Adj,Dec,27.85,,,,+0.2%,-4.7%,-0.3%
+AMH,Extended,Bedding / furniture / household goods,Real Estate,Equity Real Estate Investment,Adj,Dec,33.3,,,,+3.7%,-0.4%,+4.2%
+HON,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,228.48,,,,+11.7%,+3.7%,+14.7%
+GEV,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,735.31,,,,+12.5%,-22.9%,+24.7%
+ETN,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,325.92,,,,+2.3%,-21.7%,-4.6%
+PH,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Jun,912.36,,,,+3.8%,-9.8%,+5.9%
+ROP,Extended,Industrial / Cyclical,Information Technology,Software & Services,Adj,Dec,484.45,,,,+8.8%,+14.6%,+8.6%
+AME,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,230.35,,,,+12.2%,-5.5%,+17.4%
+FTV,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,66.03,,,,+19.6%,+10.2%,+24.0%
+EMN,Extended,Industrial / Cyclical,Materials,Materials,Adj,Dec,62.56,,,,-2.0%,-13.9%,+2.1%
+NDSN,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Oct,324.17,,,,+34.8%,-2.0%,+36.2%
+IEX,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,227.42,,,,+27.8%,-2.8%,+30.9%
+TDY,Extended,Industrial / Cyclical,Information Technology,Technology Hardware & Equipmen,Adj,Dec,645.51,,,,+26.4%,+3.0%,+29.7%
+SWK,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,110.92,,,,+49.3%,+11.8%,+54.4%
+CAT,Extended,Industrial / Cyclical,Industrials,Capital Goods,GAAP,Dec,561.74,,,,-1.9%,-31.2%,-2.1%
+MMM,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,191.23,,,,+19.4%,+6.9%,+12.0%
+PPG,Extended,Industrial / Cyclical,Materials,Materials,Adj,Dec,124.88,,,,+21.9%,+10.1%,+25.0%
+AXTA,Extended,Industrial / Cyclical,Materials,Materials,Adj,Dec,36.7,,,,+13.6%,+0.0%,+23.3%
+SHW,Extended,Industrial / Cyclical,Materials,Materials,Adj,Dec,363.24,,,,+12.1%,+5.2%,+5.8%
+AVY,Extended,Industrial / Cyclical,Materials,Materials,Adj,Dec,192.26,,,,+5.7%,+7.8%,+11.6%
+SNA,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,362.98,,,,+5.3%,-8.3%,+6.6%
+ST,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,38.53,,,,+15.7%,-9.3%,+21.4%
+ZBRA,Extended,Industrial / Cyclical,Information Technology,Technology Hardware & Equipmen,Adj,Dec,331.5,,,,+36.5%,-8.2%,+32.3%
+LIN,Extended,Industrial / Cyclical,Materials,Materials,GAAP,Dec,532.61,,,,+24.9%,+9.7%,+30.6%
+APD,Extended,Industrial / Cyclical,Materials,Materials,Adj,Sep,319.09,,,,+29.2%,+4.5%,+23.2%
+URI,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,1042.35,,,,+28.8%,+0.5%,+27.9%
+WSC,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,17.6,,,,-6.5%,-16.0%,-12.8%
+FLR,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,47.38,,,,+19.6%,-12.4%,+11.7%
+J,Extended,Industrial / Cyclical,Industrials,Commercial & Professional Serv,Adj,Sep,146.57,,,,+10.7%,-2.7%,+7.9%
+ACM,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Sep,84.19,,,,-11.7%,+27.1%,-20.2%
+DE,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Oct,654.24,,,,+40.5%,+5.1%,+39.2%
+DOW,Extended,Industrial / Cyclical,Materials,Materials,Adj,Dec,30.2,,,,+29.2%,-0.4%,+26.3%
+FMC,Extended,Industrial / Cyclical,Materials,Materials,Adj,Dec,4.25,,,,-69.4%,-60.1%,-69.5%
+MWA,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Sep,24.29,,,,+2.0%,-1.7%,-0.0%
+BNR,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,56.58,,,,+14.2%,-6.4%,+14.7%
+MIDD,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,136.21,,,,+13.9%,+19.9%,+43.9%
+LECO,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,257.43,,,,+7.4%,-11.1%,+7.8%
+GWW,Extended,Distributors,Industrials,Capital Goods,Adj,Dec,1431.87,,,,+41.9%,+8.4%,+51.5%
+FAST,Extended,Distributors,Industrials,Capital Goods,Adj,Dec,53.41,,,,+33.1%,+4.4%,+32.5%
+WSO,Extended,Distributors,Industrials,Capital Goods,Adj,Dec,312.0,,,,-7.4%,-0.3%,-9.7%
+WCC,Extended,Distributors,Industrials,Capital Goods,Adj,Dec,302.6,,,,+23.7%,-13.7%,+14.4%
+MSM,Extended,Distributors,Industrials,Capital Goods,Adj,Aug,109.79,,,,+30.5%,-10.0%,+22.9%
+SITE,Extended,Distributors,Industrials,Capital Goods,Adj,Dec,116.84,,,,-6.2%,+22.3%,-13.8%
+GPC,Extended,Distributors,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,124.0,,,,+0.8%,-9.3%,-4.5%
+DNOW,Extended,Distributors,Industrials,Capital Goods,Adj,Dec,13.54,,,,+2.2%,-16.8%,-2.4%
+TCEHY,Extended,China equities,Communication Services,Media & Entertainment,GAAP,Dec,45.29,,,,-40.8%,-20.4%,-42.6%
+BIDU,Extended,China equities,Communication Services,Media & Entertainment,Adj,Dec,63.49,,,,-51.4%,-34.5%,-45.4%
+JD,Extended,China equities,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,27.35,,,,-4.7%,-4.0%,-7.0%
+700,Extended,China equities,Communication Services,Media & Entertainment,GAAP,Dec,352.0,,,,-41.2%,-22.7%,-42.4%
+TCOM,Extended,China equities,Consumer Discretionary,Consumer Services,Adj,Dec,40.69,,,,-43.4%,-8.8%,-41.6%
+3988,Extended,China equities,Financials,Banks,GAAP,Dec,6.14,,,,+37.7%,+10.0%,+31.2%
+3690,Extended,China equities,Consumer Discretionary,Consumer Services,GAAP,Dec,67.85,,,,-34.3%,-12.5%,-33.8%
+1398,Extended,China equities,Financials,Banks,GAAP,Dec,7.625,,,,+21.2%,+2.4%,+18.4%
+VIPS,Extended,China equities,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,13.18,,,,-25.5%,-2.2%,-33.3%
+2199,Extended,China equities,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,2.46,,,,+0.1%,-5.4%,+14.7%
+600104,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,9.79,,,,-35.7%,-5.3%,-34.6%
+175,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,13.35,,,,-25.4%,-26.2%,-21.2%
+2333,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,5.645,,,,-63.1%,-29.2%,-62.3%
+NRG,Extended,Utilities,Utilities,Utilities,Adj,Dec,93.83,,,,-41.1%,-18.0%,-44.3%
+CEG,Extended,Utilities,Utilities,Utilities,Adj,Dec,238.1,,,,-32.6%,-15.7%,-33.7%
+VST,Extended,Utilities,Utilities,Utilities,Adj,Dec,122.65,,,,-24.0%,-12.3%,-30.6%
+AI,Extended,Technology,Information Technology,Software & Services,Adj,Apr,10.22,,,,-24.2%,-1.1%,-27.8%
+PATH,Extended,Software,Information Technology,Software & Services,Adj,Jan,12.65,,,,-22.8%,-31.0%,-6.9%
+ON,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,66.24,,,,+22.3%,-11.4%,+33.4%
+MCHP,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Mar,60.37,,,,-5.3%,-20.0%,+14.8%
+NXPI,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,253.19,,,,+16.6%,+12.1%,+30.7%
+HIMS,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,15.0,,,,-53.8%,-52.6%,-60.9%
+DOCS,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Mar,29.6,,,,-33.2%,+15.7%,-41.9%
+COIN,Extended,Financials and related,Financials,Financial Services,Adj,Dec,107.04,,,,-52.7%,-43.9%,-59.6%
+SOFI,Extended,Financials and related,Financials,Financial Services,Adj,Dec,13.37,,,,-48.9%,-30.3%,-53.1%
+CPNG,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,16.33,,,,-30.8%,+0.6%,-41.4%
+MELI,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,1532.92,,,,-23.9%,-20.6%,-24.6%
+SE,Extended,Internet,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,69.11,,,,-45.8%,-41.6%,-48.5%
+GTLB,Extended,Software,Information Technology,Software & Services,Adj,Jan,45.57,,,,+21.4%,+1.7%,+12.3%
+IONQ,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,24.97,,,,-44.4%,-41.2%,-46.8%
+ZS,Extended,Software,Information Technology,Software & Services,Adj,Jul,239.49,,,,+6.5%,+27.9%,-5.0%
+S,Extended,Software,Information Technology,Software & Services,Adj,Jan,25.29,,,,+68.6%,+11.4%,+58.7%
+AFRM,Extended,Payments,Financials,Financial Services,Adj,Jun,61.875,,,,-16.9%,-20.2%,-10.1%
+GRAB,Extended,Internet,Industrials,Transportation,Adj,Dec,2.87,,,,-42.5%,-20.1%,-46.1%
+GLBE,Extended,Internet,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,38.18,,,,-2.9%,-3.3%,-4.4%
+DUOL,Extended,Internet,Consumer Discretionary,Consumer Services,Adj,Dec,155.34,,,,-11.5%,+8.7%,-17.6%
+INSP,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,55.05,,,,-40.3%,-9.5%,-56.8%
+GDRX,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,2.4,,,,-11.4%,-31.6%,-15.2%
+OSCR,Extended,Managed Care,Financials,Insurance,Adj,Dec,27.06,,,,+88.3%,-10.0%,+49.0%
+FSLR,Extended,Energy,Information Technology,Semiconductors & Semiconductor,Adj,Dec,149.77,,,,-42.7%,-28.7%,-45.0%
+ENPH,Extended,Energy,Information Technology,Semiconductors & Semiconductor,Adj,Dec,21.69,,,,-32.3%,-44.7%,-22.0%
+RUN,Extended,Energy,Industrials,Capital Goods,Adj,Dec,6.97,,,,-62.1%,-23.1%,-63.8%
+PLUG,Extended,Energy,Industrials,Capital Goods,Adj,Dec,1.155,,,,-41.4%,-49.1%,-41.7%
+GFS,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,37.71,,,,+8.0%,-18.6%,+6.9%
+2454,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,3680.0,,,,+157.3%,-7.7%,+163.8%
+AMG,Extended,Financials and related,Financials,Financial Services,Adj,Dec,375.58,,,,+30.3%,+1.4%,+40.4%
+AB,Extended,Financials and related,Financials,Financial Services,Adj,Dec,31.73,,,,-17.5%,-13.3%,-22.8%
+BLK,Extended,Financials and related,Financials,Financial Services,Adj,Dec,1166.96,,,,+9.0%,-0.1%,+12.2%
+FHI,Extended,Financials and related,Financials,Financial Services,Adj,Dec,61.06,,,,+17.3%,-5.9%,+21.3%
+IVZ,Extended,Financials and related,Financials,Financial Services,Adj,Dec,28.99,,,,+10.4%,-13.0%,+18.2%
+IR,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,85.11,,,,+7.4%,+7.8%,+6.6%
+BRK/B,Extended,Financials and related,Financials,Financial Services,GAAP,Dec,580.79,,,,+15.5%,+15.3%,+13.6%
+CSCO,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Jul,97.04,,,,+26.0%,-13.5%,+27.6%
+AMGN,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,474.08,,,,+44.8%,+8.5%,+37.6%
+NEE,Extended,Utilities,Utilities,Utilities,Adj,Dec,84.95,,,,+5.8%,+1.8%,-0.7%
+WELL,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,249.69,,,,+34.5%,+4.2%,+21.1%
+PLD,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,126.95,,,,-0.6%,-10.5%,-0.9%
+COP,Extended,Energy,Energy,Energy,Adj,Dec,136.8,,,,+46.1%,+5.6%,+57.1%
+TT,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,406.13,,,,+4.3%,-10.6%,-3.2%
+SO,Extended,Utilities,Utilities,Utilities,Adj,Dec,95.04,,,,+9.0%,+6.7%,+5.3%
+PWR,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,580.6,,,,+37.6%,-6.6%,+26.1%
+NEM,Extended,Materials,Materials,Materials,Adj,Dec,106.87,,,,+7.0%,-19.2%,+18.1%
+CDNS,Extended,Software,Information Technology,Software & Services,Adj,Dec,303.91,,,,-2.8%,-12.6%,-0.8%
+BNY,Extended,Financials and related,Financials,Financial Services,Adj,Dec,149.66,,,,+28.9%,-7.8%,+34.4%
+CMI,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,431.16,,,,-15.5%,-24.9%,-13.3%
+DUK,Extended,Utilities,Utilities,Utilities,Adj,Dec,131.91,,,,+12.5%,+9.2%,+6.9%
+WMB,Extended,Energy,Energy,Energy,Adj,Dec,67.13,,,,+11.7%,-9.5%,+11.5%
+FCX,Extended,Materials,Materials,Materials,Adj,Dec,50.77,,,,-0.0%,-35.3%,+20.5%
+WM,Extended,Industrial / Cyclical,Industrials,Commercial & Professional Serv,Adj,Dec,246.49,,,,+12.2%,+13.2%,+13.4%
+SNPS,Extended,Software,Information Technology,Software & Services,Adj,Oct,420.07,,,,-10.6%,-9.6%,+2.5%
+EMR,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Sep,162.29,,,,+22.3%,+2.9%,+23.5%
+ITW,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,284.14,,,,+15.4%,+0.9%,+14.1%
+COHR,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jun,223.79,,,,+21.2%,-24.2%,+45.3%
+AEP,Extended,Utilities,Utilities,Utilities,Adj,Dec,127.67,,,,+10.7%,+4.0%,+4.0%
+CL,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Dec,99.76,,,,+26.2%,+9.7%,+24.6%
+SPG,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,235.27,,,,+27.1%,+9.5%,+26.8%
+MPWR,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,1265.02,,,,+39.6%,-3.5%,+36.8%
+EOG,Extended,Energy,Energy,Energy,Adj,Dec,148.7,,,,+41.6%,+2.9%,+40.0%
+TER,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,222.96,,,,+15.2%,-40.1%,+24.3%
+ALAB,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,206.84,,,,+24.3%,-32.0%,+34.1%
+FIX,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,1128.64,,,,+20.9%,-30.1%,+16.2%
+NSC,Extended,Industrial / Cyclical,Industrials,Transportation,Adj,Dec,327.4,,,,+13.4%,-5.9%,+12.9%
+DLR,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,167.16,,,,+8.0%,-13.0%,+5.2%
+WBD,Extended,Media content,,,Adj,Dec,,,,,,,
+CIEN,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Oct,256.58,,,,+9.7%,-35.8%,+28.1%
+BSX,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,45.25,,,,-52.5%,-3.0%,-55.2%
+RSG,Extended,Industrial / Cyclical,Industrials,Commercial & Professional Serv,Adj,Dec,253.26,,,,+19.5%,+15.5%,+16.5%
+NBIS,Extended,Software,Information Technology,Software & Services,Adj,Dec,89.46,,,,+6.9%,-59.1%,-5.5%
+LITE,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jun,514.63,,,,+39.6%,-46.2%,+66.9%
+CARR,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,54.55,,,,+3.2%,-7.3%,+0.3%
+D,Extended,Utilities,Utilities,Utilities,Adj,Dec,67.94,,,,+16.0%,+2.2%,+8.6%
+SRE,Extended,Utilities,Utilities,Utilities,Adj,Dec,79.05,,,,-10.5%,-6.7%,-15.7%
+TRGP,Extended,Energy,Energy,Energy,Adj,Dec,280.55,,,,+52.1%,-2.9%,+62.0%
+O,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,60.51,,,,+7.3%,-2.1%,+5.9%
+BKR,Extended,Energy,Energy,Energy,Adj,Dec,47.47,,,,+4.2%,-23.6%,-4.2%
+NUE,Extended,Materials,Materials,Materials,Adj,Dec,256.75,,,,+57.4%,+1.7%,+61.3%
+OKE,Extended,Energy,Energy,Energy,Adj,Dec,87.74,,,,+19.4%,-7.4%,+22.7%
+CRWV,Extended,Software,Information Technology,Software & Services,Adj,Dec,44.15,,,,-38.3%,-49.1%,-40.6%
+ETR,Extended,Utilities,Utilities,Utilities,Adj,Dec,107.95,,,,+16.8%,+1.4%,+11.8%
+CTVA,Extended,Materials,Materials,Materials,Adj,Dec,8.26,,,,-31.4%,-44.2%,-31.0%
+LHX,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,266.09,,,,-9.4%,+1.6%,-3.6%
+ROK,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Sep,394.25,,,,+1.3%,-8.9%,+0.1%
+EW,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,106.0,,,,+24.3%,+17.8%,+22.2%
+FANG,Extended,Energy,Energy,Energy,Adj,Dec,182.26,,,,+21.2%,-9.1%,+22.1%
+FER,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,60.25,,,,-6.7%,+2.5%,-8.4%
+OXY,Extended,Energy,Energy,Energy,Adj,Dec,54.17,,,,+31.7%,-8.5%,+30.8%
+XEL,Extended,Utilities,Utilities,Utilities,Adj,Dec,81.47,,,,+10.3%,+5.6%,+0.3%
+FITB,Extended,Banks,Financials,Banks,Adj,Dec,52.07,,,,+11.2%,-5.1%,+20.2%
+RKLB,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,50.88,,,,-27.1%,-24.7%,+21.3%
+DVN,Extended,Energy,Energy,Energy,Adj,Dec,42.84,,,,+17.0%,-9.1%,+17.7%
+EXC,Extended,Utilities,Utilities,Utilities,Adj,Dec,46.66,,,,+7.0%,+6.1%,+0.2%
+DHI,Extended,Consumer discretionary,Consumer Discretionary,Consumer Durables & Apparel,Adj,Sep,156.8,,,,+8.9%,+7.9%,+0.0%
+ODFL,Extended,Industrial / Cyclical,Industrials,Transportation,Adj,Dec,176.01,,,,+12.3%,-12.0%,+30.5%
+GRMN,Extended,Consumer discretionary,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,287.46,,,,+41.7%,-0.8%,+47.6%
+CCEP,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,118.06,,,,+30.2%,+10.0%,+29.3%
+KDP,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,35.45,,,,+26.6%,+11.2%,+28.1%
+AMP,Extended,Financials and related,Financials,Financial Services,Adj,Dec,507.12,,,,+3.4%,-8.8%,+11.8%
+VTR,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,88.59,,,,+14.5%,-4.6%,+10.6%
+BDX,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Sep,219.36,,,,+41.2%,+16.6%,+41.4%
+VMC,Extended,Materials,Materials,Materials,Adj,Dec,295.05,,,,+3.4%,+7.7%,-0.0%
+PEG,Extended,Utilities,Utilities,Utilities,Adj,Dec,75.28,,,,-6.3%,+2.7%,-9.6%
+ED,Extended,Utilities,Utilities,Utilities,Adj,Dec,120.18,,,,+21.0%,+12.6%,+20.0%
+ADSK,Extended,Software,Information Technology,Software & Services,Adj,Jan,251.88,,,,-14.9%,-6.9%,-16.4%
+JBL,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Aug,235.91,,,,+3.5%,-24.4%,+13.8%
+ALNY,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,162.7,,,,-59.1%,-31.2%,-63.4%
+TKO,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,193.7,,,,-7.3%,+5.1%,+0.2%
+EME,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,634.97,,,,+3.8%,-18.1%,+4.0%
+MLM,Extended,Materials,Materials,Materials,Adj,Dec,542.57,,,,-12.9%,+2.6%,-12.8%
+WEC,Extended,Utilities,Utilities,Utilities,Adj,Dec,119.08,,,,+12.9%,+12.0%,+6.1%
+PCG,Extended,Utilities,Utilities,Utilities,Adj,Dec,14.43,,,,-10.2%,-19.6%,-9.9%
+HBAN,Extended,Banks,Financials,Banks,Adj,Dec,15.04,,,,-13.3%,-10.8%,-7.6%
+KVUE,Extended,Cons. staples,,,Adj,Dec,19.31,,,,+11.9%,+0.6%,+12.1%
+ADM,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,67.82,,,,+18.0%,-14.3%,+12.0%
+STLD,Extended,Materials,Materials,Materials,Adj,Dec,222.01,,,,+31.0%,-5.9%,+33.2%
+KMB,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Dec,109.11,,,,+8.1%,-0.8%,+0.8%
+TRI,Extended,Industrial / Cyclical,Industrials,Commercial & Professional Serv,Adj,Dec,111.72,,,,-15.3%,+6.6%,-16.6%
+Q,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,111.0,,,,+35.9%,-12.1%,+40.1%
+ZTS,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,82.45,,,,-34.5%,+9.9%,-35.4%
+NTRS,Extended,Financials and related,Financials,Financial Services,Adj,Dec,169.35,,,,+24.0%,-9.1%,+28.9%
+AEE,Extended,Utilities,Utilities,Utilities,Adj,Dec,114.85,,,,+15.0%,+7.6%,+8.3%
+LVS,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,41.15,,,,-36.8%,-7.0%,-39.7%
+DOV,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,206.92,,,,+6.0%,+2.5%,+11.1%
+MSTR,Extended,Software,Information Technology,Software & Services,Adj,Dec,81.62,,,,-46.3%,-40.6%,-53.5%
+NTAP,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Apr,172.67,,,,+61.2%,-9.4%,+58.1%
+CFG,Extended,Banks,Financials,Banks,Adj,Dec,62.54,,,,+7.1%,-10.9%,+15.9%
+RJF,Extended,Financials and related,Financials,Financial Services,Adj,Sep,165.15,,,,+2.8%,-6.2%,+6.0%
+GEHC,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,84.62,,,,+3.2%,+16.7%,+4.9%
+RMD,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Jun,242.92,,,,+0.9%,+3.0%,-4.8%
+VICI,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,25.12,,,,-10.7%,-2.5%,-12.9%
+ATO,Extended,Utilities,Utilities,Utilities,Adj,Sep,173.16,,,,+3.3%,+3.6%,-1.5%
+CNP,Extended,Utilities,Utilities,Utilities,Adj,Dec,40.18,,,,+4.8%,+2.3%,+0.6%
+EIX,Extended,Utilities,Utilities,Utilities,Adj,Dec,63.53,,,,+5.8%,-13.8%,+7.5%
+OTIS,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,79.5,,,,-9.0%,+11.2%,-10.2%
+HUBB,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,434.01,,,,-2.3%,-7.7%,+1.3%
+XYL,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,95.86,,,,-29.6%,-14.9%,-32.1%
+CINF,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,193.12,,,,+18.2%,+11.9%,+14.6%
+PPL,Extended,Utilities,Utilities,Utilities,Adj,Dec,35.37,,,,+1.0%,+2.7%,-3.7%
+FE,Extended,Utilities,Utilities,Utilities,Adj,Dec,47.34,,,,+5.7%,+2.4%,-0.0%
+ECHO,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,88.77,,,,-18.3%,+2.7%,+25.2%
+ES,Extended,Utilities,Utilities,Utilities,Adj,Dec,73.02,,,,+8.5%,+3.0%,+9.5%
+PHM,Extended,Consumer discretionary,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,134.49,,,,+14.7%,+6.1%,+5.4%
+RF,Extended,Banks,Financials,Banks,Adj,Dec,28.1,,,,+3.7%,-7.6%,+10.4%
+KEY,Extended,Banks,Financials,Banks,Adj,Dec,20.5,,,,-0.7%,-6.9%,+11.4%
+AWK,Extended,Utilities,Utilities,Utilities,Adj,Dec,153.76,,,,+17.8%,+12.5%,+18.4%
+WST,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,366.17,,,,+33.1%,+5.8%,+32.1%
+SW,Extended,Materials,Materials,Materials,Adj,Dec,43.59,,,,+12.7%,-10.4%,+21.8%
+DRI,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,May,243.26,,,,+32.2%,+15.2%,+35.1%
+FDXF,Extended,Industrial / Cyclical,Industrials,Transportation,Adj,May,121.07,,,,,-9.1%,
+CMS,Extended,Utilities,Utilities,Utilities,Adj,Dec,71.8,,,,+2.7%,+5.0%,-4.6%
+MRNA,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,228.64,,,,+675.3%,+60.1%,+814.2%
+CHD,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Dec,112.62,,,,+34.3%,+10.0%,+33.2%
+L,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,111.34,,,,+5.7%,+1.4%,+2.8%
+PFG,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,110.87,,,,+25.7%,-1.2%,+31.1%
+NI,Extended,Utilities,Utilities,Utilities,Adj,Dec,45.2,,,,+8.2%,+10.4%,+3.3%
+FFIV,Extended,Technology,Information Technology,Software & Services,Adj,Sep,322.86,,,,+26.5%,-21.3%,+35.5%
+INCY,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,122.63,,,,+24.2%,-4.0%,+16.1%
+VLTO,Extended,Industrial / Cyclical,Industrials,Commercial & Professional Serv,Adj,Dec,120.06,,,,+20.3%,+22.0%,+18.6%
+BG,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,91.4,,,,+2.6%,-18.1%,-5.3%
+EXE,Extended,Energy,Energy,Energy,Adj,Dec,87.45,,,,-20.8%,-10.8%,-26.4%
+STE,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Mar,261.2,,,,+3.0%,+12.1%,-2.1%
+TSN,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Sep,63.2,,,,+7.8%,+14.2%,+9.1%
+EVRG,Extended,Utilities,Utilities,Utilities,Adj,Dec,87.64,,,,+20.9%,+7.6%,+13.7%
+AMCR,Extended,Materials,Materials,Materials,Adj,Jun,45.56,,,,+9.3%,-2.1%,+5.7%
+LII,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,350.04,,,,-27.9%,-10.5%,-29.1%
+FOX,Extended,Media content,Communication Services,Media & Entertainment,Adj,Jun,58.87,,,,-9.3%,-2.5%,+1.3%
+LNT,Extended,Utilities,Utilities,Utilities,Adj,Dec,73.22,,,,+12.6%,+7.3%,+5.8%
+DD,Extended,Materials,Industrials,Capital Goods,Adj,Dec,157.28,,,,+30.4%,+13.3%,+32.9%
+VTRS,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,20.2,,,,+62.2%,+19.6%,+89.8%
+WY,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,20.83,,,,-12.1%,-12.1%,-6.4%
+ESS,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,280.79,,,,+7.3%,+0.0%,+7.1%
+LYB,Extended,Materials,Materials,Materials,Adj,Dec,57.77,,,,+33.4%,-8.4%,+19.3%
+KIM,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,26.03,,,,+28.4%,+9.3%,+26.2%
+HST,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,25.07,,,,+45.6%,+12.2%,+46.8%
+GNRC,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,219.17,,,,+60.7%,+11.1%,+47.3%
+ALB,Extended,Materials,Materials,Materials,Adj,Dec,82.93,,,,-41.4%,-38.9%,-34.7%
+AKAM,Extended,Software,Information Technology,Software & Services,Adj,Dec,90.62,,,,+3.9%,-18.5%,+1.3%
+TSCO,Extended,Retailers,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,40.01,,,,-20.0%,+15.3%,-26.8%
+BR,Extended,Industrial / Cyclical,Industrials,Commercial & Professional Serv,Adj,Jun,186.79,,,,-16.3%,+2.0%,-17.9%
+CF,Extended,Materials,Materials,Materials,Adj,Dec,119.5,,,,+54.5%,-4.9%,+52.4%
+MAA,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,117.49,,,,-15.4%,-8.8%,-13.3%
+TXT,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,82.13,,,,-5.8%,-0.3%,-1.1%
+REG,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,75.78,,,,+9.8%,+0.4%,+6.3%
+NWS,Extended,Media content,Communication Services,Media & Entertainment,Adj,Jun,29.25,,,,-1.3%,-17.2%,-0.2%
+NWSA,Extended,Media content,Communication Services,Media & Entertainment,Adj,Jun,26.3,,,,+0.7%,-15.7%,+2.8%
+DOC,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,20.96,,,,+30.3%,-1.2%,+15.0%
+GEN,Extended,Software,Information Technology,Software & Services,Adj,Mar,30.47,,,,+12.1%,-0.1%,+16.1%
+EG,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,436.0,,,,+28.5%,+15.4%,+39.7%
+SOLV,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,87.3,,,,+10.2%,-4.0%,+2.4%
+PTC,Extended,Software,Information Technology,Software & Services,Adj,Sep,196.85,,,,+13.0%,+23.8%,+13.5%
+AIZ,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,328.18,,,,+36.3%,+15.0%,+43.6%
+APTV,Extended,Autos,Consumer Discretionary,Automobiles & Components,Adj,Dec,38.09,,,,-40.9%,-16.2%,-41.5%
+LDOS,Extended,Industrial / Cyclical,Industrials,Commercial & Professional Serv,Adj,Dec,131.78,,,,-27.0%,-5.8%,-30.8%
+PNW,Extended,Utilities,Utilities,Utilities,Adj,Dec,102.72,,,,+15.8%,+4.9%,+13.4%
+BF/B,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Apr,29.28,,,,+12.4%,+7.3%,+2.2%
+UDR,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,36.77,,,,+0.2%,-0.8%,+1.9%
+RVTY,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,151.27,,,,+56.4%,+16.6%,+44.5%
+PNR,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,73.41,,,,-29.5%,+18.2%,-30.8%
+ERIE,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,280.35,,,,-2.2%,+8.1%,-4.7%
+SJM,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,Apr,126.86,,,,+29.7%,-3.8%,+23.0%
+HAS,Extended,Consumer discretionary,Consumer Discretionary,Consumer Durables & Apparel,Adj,Dec,109.09,,,,+33.0%,+15.8%,+32.0%
+TRMB,Extended,Software,Information Technology,Software & Services,Adj,Dec,55.78,,,,-28.8%,-9.4%,-31.4%
+APA,Extended,Energy,Energy,Energy,Adj,Dec,46.1,,,,+88.5%,+8.8%,+86.9%
+CLX,Extended,Cons. staples,Consumer Staples,Household & Personal Products,Adj,Jun,111.26,,,,+10.3%,+7.4%,+3.3%
+CPT,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,98.95,,,,-10.1%,-6.5%,-6.7%
+BAX,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,26.79,,,,+40.2%,+3.3%,+41.7%
+TECH,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Jun,72.82,,,,+23.8%,+0.5%,+12.7%
+HII,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,304.48,,,,-10.5%,+2.4%,-3.1%
+SKYD,Extended,Media content,Communication Services,Media & Entertainment,Adj,Dec,6.62,,,,-49.5%,-37.4%,-57.2%
+FRT,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,114.49,,,,+13.6%,-2.1%,+16.2%
+GDDY,Extended,Software,Information Technology,Software & Services,Adj,Dec,103.07,,,,-16.9%,+6.3%,-18.9%
+AES,Extended,Utilities,Utilities,Utilities,Adj,Dec,15.03,,,,+4.8%,+1.9%,+8.1%
+BXP,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,64.24,,,,-4.8%,-8.2%,-11.6%
+NCLH,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,16.97,,,,-24.0%,+1.9%,-7.4%
+HSIC,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,89.25,,,,+18.1%,-1.1%,+18.6%
+ARE,Extended,Real Estate,Real Estate,Equity Real Estate Investment,Adj,Dec,43.37,,,,-11.4%,-17.0%,-19.0%
+IT,Extended,Software,Information Technology,Software & Services,Adj,Dec,186.56,,,,-26.1%,-5.1%,-19.3%
+AOS,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,67.4,,,,+0.8%,+8.8%,+1.6%
+MOS,Extended,Materials,Materials,Materials,Adj,Dec,21.04,,,,-12.7%,-11.4%,-13.3%
+CAG,Extended,Cons. staples,Consumer Staples,"Food, Beverage & Tobacco",Adj,May,15.52,,,,-10.3%,-3.1%,-12.9%
+HONA,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,167.6,,,,,+4.3%,
+ENTG,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,135.99,,,,+61.4%,-6.4%,+81.1%
+TW,Extended,Financials and related,Financials,Financial Services,Adj,Dec,128.35,,,,+19.4%,+18.7%,+18.9%
+AZN,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,183.69,,,,+4.7%,+11.7%,-2.6%
+ASX,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,31.34,,,,+94.7%,-19.4%,+117.6%
+SPCX,Extended,Aerospace / defense,Communication Services,Telecommunication Services,GAAP,Dec,133.59,,,,,-5.2%,
+MDLN,Extended,Drug distributors / PBMs,Health Care,Health Care Equipment & Servic,Adj,Dec,41.19,,,,-1.9%,+18.9%,
+SUNB,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Apr,76.63,,,,,+4.0%,
+CHYM,Extended,Payments,Financials,Financial Services,Adj,Dec,33.65,,,,+33.7%,+0.9%,+66.8%
+CRCL,Extended,Payments,Financials,Financial Services,Adj,Dec,49.29,,,,-37.8%,-47.7%,-32.1%
+FIG,Extended,Software,Information Technology,Software & Services,Adj,Dec,17.73,,,,-52.6%,-42.1%,-50.9%
+CRDO,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Apr,115.57,,,,-19.7%,-51.9%,-29.5%
+MTSI,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Sep,209.55,,,,+22.3%,-24.4%,+24.7%
+LSCC,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,103.62,,,,+40.8%,-14.0%,+48.0%
+SITM,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,413.31,,,,+17.0%,-31.1%,+42.9%
+TSEM,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,129.89,,,,+10.6%,-40.9%,+25.5%
+MKSI,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,189.55,,,,+18.6%,-30.1%,+24.7%
+FN,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jun,307.59,,,,-32.4%,-28.9%,-31.5%
+ONTO,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,178.42,,,,+13.0%,-39.0%,+27.0%
+NVMI,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,306.85,,,,-6.6%,-17.3%,-0.3%
+CAMT,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,99.18,,,,-6.7%,-31.5%,-4.9%
+UMC,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,13.44,,,,+71.0%,-29.5%,+83.4%
+BE,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,163.02,,,,+87.6%,-25.2%,+61.2%
+TLN,Extended,Utilities,Utilities,Utilities,Adj,Dec,359.64,,,,-4.1%,+18.1%,-8.4%
+NVT,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,107.47,,,,+5.4%,-30.9%,+0.9%
+8035,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,8220.0,,,,+19.8%,-26.9%,+29.2%
+6857,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,26585.0,,,,+35.4%,-24.6%,+29.2%
+6146,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,44280.0,,,,-8.1%,-25.4%,+1.3%
+285A,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,8450.0,,,,+142.9%,-47.1%,+169.5%
+2317,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,219.0,,,,-5.0%,-13.4%,-2.9%
+9984,Extended,Technology,Communication Services,Telecommunication Services,GAAP,Mar,2984.5,,,,-32.2%,-42.2%,-29.0%
+981,Extended,China equities,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,53.4,,,,-25.3%,-23.9%,-22.4%
+EHC,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,139.23,,,,+31.2%,+16.4%,+19.8%
+ARDT,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,16.45,,,,+86.3%,+49.7%,+81.8%
+ACHC,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,36.11,,,,+154.5%,+19.5%,+110.6%
+SGRY,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,26.75,,,,+73.1%,+92.0%,+56.8%
+KNSL,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,416.04,,,,+6.4%,+9.0%,+9.1%
+RLI,Extended,Insurance and reinsurance,Financials,Insurance,Adj,Dec,71.61,,,,+16.4%,+11.5%,+20.3%
+RYAN,Extended,Insurance Brokers / Consultants,Financials,Insurance,Adj,Dec,50.3,,,,-2.6%,+15.6%,-13.4%
+CRBG,Extended,Financials and related,Financials,Financial Services,Adj,Dec,35.42,,,,+17.4%,+8.6%,+17.9%
+EQH,Extended,Financials and related,Financials,Financial Services,Adj,Dec,54.49,,,,+14.4%,+8.7%,+16.4%
+PGHN,Extended,Financials and related,Financials,Financial Services,Adj,Dec,654.6,,,,-33.4%,-12.9%,-31.3%
+CVC,Extended,Financials and related,Financials,Financial Services,Adj,Dec,14.69,,,,+2.7%,-0.4%,+3.7%
+PAG,Extended,Autos,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,213.4,,,,+34.8%,-2.0%,+31.6%
+OPEN,Extended,Real Estate,Real Estate,Real Estate Management & Devel,Adj,Dec,1.28,,,,-78.0%,-62.1%,-83.5%
+FTAI,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,165.59,,,,-15.9%,-17.0%,-2.7%
+CW,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,453.45,,,,-17.7%,-25.1%,-19.5%
+ATI,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,181.4,,,,+58.1%,-15.4%,+80.9%
+BWXT,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,116.57,,,,-32.6%,-25.2%,-34.6%
+MTX,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,353.9,,,,-0.4%,-1.3%,+0.2%
+WCN,Extended,Recurring services,Industrials,Commercial & Professional Serv,Adj,Dec,186.24,,,,+6.2%,+12.4%,+5.2%
+RACE,Extended,Luxury / fashion,Consumer Discretionary,Automobiles & Components,Adj,Dec,414.11,,,,+12.1%,+0.0%,+8.2%
+LSEG,Extended,Data / Information Svc,Financials,Financial Services,Adj,Dec,10470.0,,,,+17.0%,+16.6%,+18.1%
+DB1,Extended,Financials and related,Financials,Financial Services,Adj,Dec,319.8,,,,+43.0%,+10.7%,+41.8%
+REL,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Dec,3100.0,,,,+2.6%,+16.2%,+2.1%
+WKL,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Dec,88.66,,,,+0.4%,+26.4%,-2.6%
+SU,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,220.2,,,,-6.3%,-26.0%,-3.5%
+MANH,Extended,Software,Information Technology,Software & Services,Adj,Dec,253.36,,,,+46.2%,+13.2%,+43.9%
+BSY,Extended,Software,Information Technology,Software & Services,Adj,Dec,43.37,,,,+13.6%,+15.3%,+5.5%
+EVR,Extended,Financials and related,Financials,Financial Services,Adj,Dec,293.69,,,,-13.7%,+0.5%,-7.4%
+HLI,Extended,Financials and related,Financials,Financial Services,Adj,Mar,136.86,,,,-21.4%,+4.6%,-21.9%
+PJT,Extended,Financials and related,Financials,Financial Services,Adj,Dec,148.39,,,,-11.2%,-16.9%,-11.7%
+TXRH,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,187.4,,,,+12.9%,-6.4%,+6.0%
+VIK,Extended,Travel / tourism,Consumer Discretionary,Consumer Services,Adj,Dec,99.53,,,,+39.4%,+10.8%,+49.7%
+HUBS,Extended,Software,Information Technology,Software & Services,Adj,Dec,207.45,,,,-48.3%,-18.9%,-42.7%
+IOT,Extended,Software,Information Technology,Software & Services,Adj,Jan,40.12,,,,+13.2%,-4.2%,+7.4%
+PCOR,Extended,Software,Information Technology,Software & Services,Adj,Dec,75.48,,,,+3.8%,+18.5%,+2.2%
+NTNX,Extended,Software,Information Technology,Software & Services,Adj,Jul,46.5,,,,-10.0%,-33.4%,-3.8%
+RBRK,Extended,Software,Information Technology,Software & Services,Adj,Jan,112.89,,,,+47.6%,+5.5%,+65.6%
+OKTA,Extended,Software,Information Technology,Software & Services,Adj,Jan,207.46,,,,+139.9%,+20.0%,+157.5%
+P,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jan,101.46,,,,+51.4%,+2.2%,+18.3%
+VYLR,Extended,Materials,Consumer Staples,"Food, Beverage & Tobacco",Adj,Dec,70.58,,,,,,
