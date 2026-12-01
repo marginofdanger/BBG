@@ -2,3 +2,4 @@
 output/_estimate_cache.pkl
 .worktrees/
 output/snapshots/_quarantine_*/
+output/signals/

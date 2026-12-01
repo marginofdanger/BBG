@@ -7,6 +7,8 @@
 #   2. python scripts\pull_earnings.py    -> earnings calendar + consensus JSON
 #   3. python scripts\pull_estimates.py   -> estimate histories CSV (chains pull_prices.py)
 #   4. Commit & push only output/snapshots (matches the repo's snapshot-commit convention).
+#   5. python scripts\pull_signals.py     -> output\signals (beat history, analyst counts; local
+#      only, never fatal)
 #
 # Each run appends to output\logs\weekly_update_<timestamp>.log.
 # Native exit codes are checked explicitly; warnings on stderr are merged into
@@ -88,6 +90,24 @@ if ([string]::IsNullOrWhiteSpace($staged)) {
     git push 2>&1 | Tee-Object -FilePath $log -Append
     if ($LASTEXITCODE -ne 0) { Log "git push FAILED (exit $LASTEXITCODE)."; exit 1 }
     Log "Committed & pushed snapshot $today."
+}
+
+# 5) Screening signals: eight quarters of EPS against consensus, analyst counts, returns on capital.
+# Runs after the snapshot is pushed and never fails the run: the snapshot matters more, and a
+# reader of output\signals can tell a stale file by its date. The folder is git-ignored.
+# The xBBG venv is the interpreter this script was tested with; the default python is the fallback.
+$sigPy = 'C:\Users\AdrianOw\Projects\xBBG\.venv\Scripts\python.exe'
+if (-not (Test-Path $sigPy)) { $sigPy = 'python' }
+Log "Running pull_signals.py ($sigPy) ..."
+& $sigPy scripts\pull_signals.py 2>&1 | Tee-Object -FilePath $log -Append
+if ($LASTEXITCODE -ne 0 -and $sigPy -ne 'python') {
+    Log "pull_signals.py failed (exit $LASTEXITCODE) -- retrying with the default python."
+    python scripts\pull_signals.py 2>&1 | Tee-Object -FilePath $log -Append
+}
+if ($LASTEXITCODE -ne 0) {
+    Log "pull_signals.py FAILED (exit $LASTEXITCODE) -- signals not refreshed this week (not fatal)."
+} else {
+    Log "Signals refreshed."
 }
 
 Log "=== Weekly BBG update complete ==="
