@@ -3963,13 +3963,13 @@
         },
         {
           "quarter": "Q1'26",
-          "eps_beat_pct": -3.3,
+          "eps_beat_pct": 12.6,
           "rev_beat_pct": -2.8,
           "stock_rxn": 1.1
         },
         {
           "quarter": "Q4'25",
-          "eps_beat_pct": 59.3,
+          "eps_beat_pct": -13.2,
           "rev_beat_pct": -1.1,
           "stock_rxn": 6.8
         }
@@ -4009,8 +4009,8 @@
           "consensus": 6.898000000000001,
           "guidance_low": null,
           "guidance_high": null,
-          "prior_year": 4.628303,
-          "yoy": "+49%",
+          "prior_year": 2.13,
+          "yoy": "+224%",
           "vs_guide": "n/a"
         },
         {

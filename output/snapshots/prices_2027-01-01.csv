@@ -36,7 +36,7 @@ STX,Watchlist,,Information Technology,Technology Hardware & Equipmen,Adj,Jun,599
 UNH,Watchlist,,Health Care,Health Care Equipment & Servic,GAAP,Dec,350.1,,,,+0.0%,-4.1%,+6.1%
 VEEV,Watchlist,,Health Care,Health Care Equipment & Servic,Adj,Jan,277.59,,,,+0.0%,-1.5%,+24.4%
 FICO,Watchlist,,Information Technology,Software & Services,Adj,Sep,599.32,,,,+0.0%,-9.4%,-64.6%
-000660,Watchlist,,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,1124000.0,,,,+0.0%,-38.7%,+72.4%
+000660,Watchlist,,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,1124000.0,,,,+0.0%,-38.9%,+65.8%
 SNDK,Watchlist,,Information Technology,Technology Hardware & Equipmen,Adj,Jun,83.77,,,,+0.0%,-62.5%,+182.3%
 SPGI,Watchlist,,Financials,Financial Services,Adj,Dec,466.76,,,,+0.0%,+20.2%,-5.6%
 MCO,Watchlist,,Financials,Financial Services,Adj,Dec,474.39,,,,+0.0%,+6.0%,-7.1%
@@ -182,7 +182,7 @@ AMD,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GA
 INTC,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,55.52,,,,+0.0%,-53.7%,+50.5%
 TXN,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,283.62,,,,+0.0%,+0.8%,+63.5%
 ADI,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Oct,350.52,,,,+0.0%,-13.4%,+29.2%
-005930,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,176100.0,,,,+0.0%,-36.2%,+46.3%
+005930,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,176100.0,,,,+0.0%,-36.2%,+36.2%
 WDC,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Jun,346.05,,,,+0.0%,-25.2%,+100.9%
 CLS,Extended,Technology,Information Technology,Technology Hardware & Equipmen,Adj,Dec,224.5,,,,+0.0%,-39.8%,-24.1%
 QRVO,Extended,Technology,,,Adj,Mar,,,,,,,
@@ -212,7 +212,7 @@ CRS,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Jun,318.54,,,,+0.
 HWM,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,239.44,,,,+0.0%,+4.8%,+16.8%
 WWD,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Sep,359.0,,,,+0.0%,+6.8%,+18.7%
 HXL,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,80.8,,,,+0.0%,-6.8%,+9.3%
-2588,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,84.4,,,,+0.0%,+21.4%,+15.9%
+2588,Extended,Aerospace / defense,Industrials,Capital Goods,Adj,Dec,84.4,,,,+0.0%,+24.2%,+14.5%
 FDS,Extended,Data / Information Svc,Financials,Financial Services,Adj,Aug,310.12,,,,+0.0%,+11.7%,+6.9%
 EXPN,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Mar,3227.0,,,,+0.0%,+33.0%,-4.0%
 EFX,Extended,Data / Information Svc,Industrials,Commercial & Professional Serv,Adj,Dec,169.6,,,,+0.0%,+21.4%,-21.8%
@@ -327,7 +327,7 @@ BROS,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,De
 SHAK,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,63.54,,,,+0.0%,+5.6%,-21.7%
 ARCO,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,6.42,,,,+0.0%,-7.1%,-12.5%
 EAT,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,8.14,,,,+0.0%,-17.5%,-39.3%
-DMP,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Jun,24.39,,,,+0.0%,+22.1%,+16.1%
+DMP,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Jun,24.39,,,,+0.0%,+23.4%,+11.8%
 DOM,Extended,Food / Restaurants,Consumer Discretionary,Consumer Services,Adj,Dec,225.8,,,,+0.0%,+6.7%,+30.2%
 LW,Extended,Food / Restaurants,Consumer Staples,"Food, Beverage & Tobacco",Adj,May,49.09,,,,+0.0%,+19.2%,+17.2%
 SYY,Extended,Food / Restaurants,Consumer Staples,Consumer Staples Distribution,Adj,Jun,77.55,,,,+0.0%,-0.3%,+5.2%
@@ -344,7 +344,7 @@ BRO,Extended,Insurance Brokers / Consultants,Financials,Insurance,Adj,Dec,72.91,
 ACN,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,Adj,Aug,234.04,,,,+0.0%,+10.2%,-12.8%
 CTSH,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,Adj,Dec,61.56,,,,+0.0%,+1.1%,-25.8%
 CNDT,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,0.8254,,,,+0.0%,-49.7%,-57.0%
-TCS,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,GAAP,Mar,2506.0,,,,-0.5%,+20.8%,-21.2%
+TCS,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,GAAP,Mar,2506.0,,,,-0.5%,+20.8%,-21.8%
 DXC,Extended,Insurance Brokers / Consultants,Information Technology,Software & Services,Adj,Mar,14.58,,,,+0.0%,+25.3%,-0.5%
 RHI,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,34.06,,,,+0.0%,-9.9%,+25.4%
 MAN,Extended,Insurance Brokers / Consultants,Industrials,Commercial & Professional Serv,Adj,Dec,43.42,,,,+0.0%,-22.9%,+46.0%
@@ -452,7 +452,7 @@ STLA,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Com
 EXO,Extended,Auto / Truck Supply Chain,Financials,Financial Services,Adj,Dec,74.9,,,,+0.0%,+10.4%,+3.4%
 VOW,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,69.15,,,,+0.0%,+1.3%,-34.2%
 BMW,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,Adj,Dec,62.74,,,,+0.0%,+14.4%,-32.6%
-005380,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,GAAP,Dec,317500.0,,,,+0.0%,-9.0%,+6.9%
+005380,Extended,Auto / Truck Supply Chain,Consumer Discretionary,Automobiles & Components,GAAP,Dec,317500.0,,,,+0.0%,-8.4%,+5.8%
 ECL,Extended,Recurring services,Materials,Materials,Adj,Dec,299.56,,,,+0.0%,+10.4%,+14.1%
 CLH,Extended,Recurring services,Industrials,Commercial & Professional Serv,Adj,Dec,286.72,,,,+0.0%,-8.3%,+22.3%
 PSA,Extended,Recurring services,Real Estate,Equity Real Estate Investment,Adj,Dec,316.56,,,,+0.0%,+11.5%,+22.0%
@@ -564,7 +564,7 @@ XRAY,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Ad
 SYK,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,289.61,,,,+0.0%,+6.1%,-17.6%
 GILD,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",GAAP,Dec,163.84,,,,+0.0%,+11.1%,+33.5%
 GRF,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,10.33,,,,+0.0%,+7.6%,-3.5%
-CSL,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Jun,202.58,,,,+0.0%,+13.7%,+17.3%
+CSL,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Jun,202.58,,,,+0.0%,+15.5%,+17.8%
 PRGO,Extended,Pharma / Med Devices,Health Care,"Pharmaceuticals, Biotechnology",Adj,Dec,15.85,,,,+0.0%,+13.1%,+13.9%
 DXCM,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,81.9,,,,+0.0%,-5.0%,+23.4%
 PODD,Extended,Pharma / Med Devices,Health Care,Health Care Equipment & Servic,Adj,Dec,139.16,,,,+0.0%,+6.4%,-51.0%
@@ -666,16 +666,16 @@ DNOW,Extended,Distributors,Industrials,Capital Goods,Adj,Dec,12.98,,,,+0.0%,-15.
 TCEHY,Extended,China equities,Communication Services,Media & Entertainment,GAAP,Dec,44.55,,,,+0.0%,-17.5%,-41.8%
 BIDU,Extended,China equities,Communication Services,Media & Entertainment,Adj,Dec,58.01,,,,+0.0%,-32.2%,-55.6%
 JD,Extended,China equities,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,26.67,,,,+0.0%,+1.1%,-7.1%
-700,Extended,China equities,Communication Services,Media & Entertainment,GAAP,Dec,350.6,,,,+0.0%,-18.7%,-41.5%
+700,Extended,China equities,Communication Services,Media & Entertainment,GAAP,Dec,350.6,,,,+0.0%,-16.8%,-43.7%
 TCOM,Extended,China equities,Consumer Discretionary,Consumer Services,Adj,Dec,41.55,,,,+0.0%,+7.2%,-42.2%
-3988,Extended,China equities,Financials,Banks,GAAP,Dec,6.16,,,,+0.0%,+1.2%,+38.1%
-3690,Extended,China equities,Consumer Discretionary,Consumer Services,GAAP,Dec,70.05,,,,+0.0%,-2.3%,-32.2%
-1398,Extended,China equities,Financials,Banks,GAAP,Dec,8.17,,,,+0.0%,+6.0%,+29.9%
+3988,Extended,China equities,Financials,Banks,GAAP,Dec,6.16,,,,+0.0%,+4.1%,+36.0%
+3690,Extended,China equities,Consumer Discretionary,Consumer Services,GAAP,Dec,70.05,,,,+0.0%,-0.2%,-33.0%
+1398,Extended,China equities,Financials,Banks,GAAP,Dec,8.17,,,,+0.0%,+9.6%,+28.9%
 VIPS,Extended,China equities,Consumer Discretionary,Consumer Discretionary Distrib,Adj,Dec,11.62,,,,+0.0%,-0.5%,-30.0%
-2199,Extended,China equities,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,3.01,,,,+0.0%,+14.2%,+22.5%
+2199,Extended,China equities,Consumer Discretionary,Consumer Durables & Apparel,Adj,Mar,3.01,,,,+0.0%,+17.6%,+27.6%
 600104,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,9.5,,,,+0.0%,-12.7%,-37.6%
-175,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,14.66,,,,+0.0%,+0.8%,-18.1%
-2333,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,5.95,,,,+0.0%,-17.6%,-61.1%
+175,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,14.66,,,,+0.0%,-0.5%,-19.5%
+2333,Extended,China equities,Consumer Discretionary,Automobiles & Components,Adj,Dec,5.95,,,,+0.0%,-16.3%,-60.6%
 NRG,Extended,Utilities,Utilities,Utilities,Adj,Dec,104.87,,,,+0.0%,+8.2%,-34.1%
 CEG,Extended,Utilities,Utilities,Utilities,Adj,Dec,267.2,,,,+0.0%,+3.2%,-24.4%
 VST,Extended,Utilities,Utilities,Utilities,Adj,Dec,138.68,,,,+0.0%,-0.8%,-14.0%
@@ -707,7 +707,7 @@ ENPH,Extended,Energy,Information Technology,Semiconductors & Semiconductor,Adj,D
 RUN,Extended,Energy,Industrials,Capital Goods,Adj,Dec,8.11,,,,+0.0%,+6.2%,-55.9%
 PLUG,Extended,Energy,Industrials,Capital Goods,Adj,Dec,1.04,,,,+0.0%,-45.0%,-47.2%
 GFS,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Adj,Dec,37.54,,,,+0.0%,-22.9%,+7.5%
-2454,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,3740.0,,,,+0.0%,-24.9%,+161.5%
+2454,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,3740.0,,,,+0.0%,-24.4%,+154.4%
 AMG,Extended,Financials and related,Financials,Financial Services,Adj,Dec,370.61,,,,+0.0%,-0.4%,+28.6%
 AB,Extended,Financials and related,Financials,Financial Services,Adj,Dec,32.3,,,,+0.0%,-7.7%,-16.1%
 BLK,Extended,Financials and related,Financials,Financial Services,Adj,Dec,1104.59,,,,+0.0%,+3.8%,+3.2%
@@ -927,13 +927,13 @@ UMC,Extended,Technology,Information Technology,Semiconductors & Semiconductor,Ad
 BE,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,205.54,,,,+0.0%,-26.0%,+136.6%
 TLN,Extended,Utilities,Utilities,Utilities,Adj,Dec,432.75,,,,+0.0%,+33.9%,+15.4%
 NVT,Extended,Industrial / Cyclical,Industrials,Capital Goods,Adj,Dec,115.95,,,,+0.0%,-30.1%,+13.7%
-8035,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,8136.0,,,,+0.0%,-35.3%,+18.5%
-6857,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,27210.0,,,,+0.0%,-27.7%,+38.6%
-6146,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,46500.0,,,,+0.0%,-23.1%,-3.5%
-285A,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,9081.0,,,,+0.0%,-52.5%,+161.1%
-2317,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,224.5,,,,+0.0%,-11.6%,-2.6%
-9984,Extended,Technology,Communication Services,Telecommunication Services,GAAP,Mar,4387.0,,,,+0.0%,-34.5%,-0.3%
-981,Extended,China equities,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,42.6,,,,+0.0%,-29.8%,-40.4%
+8035,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,8136.0,,,,+0.0%,-32.8%,+18.5%
+6857,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,27210.0,,,,+0.0%,-29.6%,+38.6%
+6146,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,46500.0,,,,+0.0%,-22.9%,-3.5%
+285A,Extended,Technology,Information Technology,Semiconductors & Semiconductor,GAAP,Mar,9081.0,,,,+0.0%,-52.9%,+161.1%
+2317,Extended,Technology,Information Technology,Technology Hardware & Equipmen,GAAP,Dec,224.5,,,,+0.0%,-10.6%,-3.2%
+9984,Extended,Technology,Communication Services,Telecommunication Services,GAAP,Mar,4387.0,,,,+0.0%,-30.5%,-0.3%
+981,Extended,China equities,Information Technology,Semiconductors & Semiconductor,GAAP,Dec,42.6,,,,+0.0%,-29.3%,-43.3%
 EHC,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,125.25,,,,+0.0%,+5.2%,+18.0%
 ARDT,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,17.8,,,,+0.0%,+73.7%,+101.6%
 ACHC,Extended,Healthcare providers,Health Care,Health Care Equipment & Servic,Adj,Dec,35.22,,,,+0.0%,+30.8%,+148.2%
